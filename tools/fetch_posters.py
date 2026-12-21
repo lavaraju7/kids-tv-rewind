@@ -6,7 +6,7 @@ Usage: python3 tools/fetch_posters.py [site_dir]
 Needs en.wikipedia.org (lookups) and upload.wikimedia.org (pictures).
 Re-running skips shows that already have a picture.
 """
-import io, json, os, re, sys, time, urllib.parse, urllib.request
+import io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,28 +14,49 @@ API = 'https://en.wikipedia.org/w/api.php'
 UA = 'kids-tv-rewind-static-site/1.0 (poster thumbnails for a personal fan page)'
 OUT = os.path.join(SITE, 'assets', 'posters')
 WIDTH = 160
+IMG_PACE = 8  # seconds between picture downloads; Wikimedia blocks bursts for ten minutes
+# Matches checked by hand and found to show the wrong thing
+EXCLUDE = {'batman', 'incredible-hulk', 'krypto-the-superdog'}
+PACE = 4  # seconds between API calls, to stay within Wikimedia's rate limits
 OK_DESC = re.compile(r'series|film|animat|televis|anime|cartoon|show|sitcom|franchise|manga|programme|program|character|comic|movie|serial|puppet', re.I)
+
+CACHE = os.path.join(os.path.expanduser('~'), '.cache', 'kids-tv-rewind-api')
 
 def get(params):
     params = dict(params, format='json', formatversion='2')
     url = API + '?' + urllib.parse.urlencode(params)
-    for i in range(5):
+    import hashlib
+    os.makedirs(CACHE, exist_ok=True)
+    cf = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + '.json')
+    if os.path.exists(cf):
+        return json.load(open(cf))
+    d = _fetch(url)
+    json.dump(d, open(cf, 'w'))
+    return d
+
+def _fetch(url):
+    for i in range(12):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA})
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.load(r)
         except Exception as e:
-            print('retry', e, file=sys.stderr); time.sleep(2 + 3 * i)
+            ra = getattr(e, 'headers', None) and e.headers.get('retry-after')
+            wait = int(ra) + 2 if ra and ra.isdigit() else 5 + 10 * i
+            print('retry', e, 'waiting', wait, file=sys.stderr); time.sleep(wait)
+        finally:
+            time.sleep(PACE)
     raise SystemExit('Wikipedia API unreachable')
 
 def lookup(titles):
     """Map each asked title to (page title, thumb url, description) or None."""
     res = {}
     for i in range(0, len(titles), 50):
+        print('lookup', i, 'of', len(titles), file=sys.stderr, flush=True)
         chunk = titles[i:i + 50]
         d = get({'action': 'query', 'redirects': 1, 'prop': 'pageimages|pageprops|description',
-                 'piprop': 'thumbnail', 'pithumbsize': 400, 'ppprop': 'disambiguation',
-                 'titles': '|'.join(chunk)})
+                 'piprop': 'thumbnail', 'pithumbsize': 330, 'pilicense': 'any', 'pilimit': 50,
+                 'ppprop': 'disambiguation', 'titles': '|'.join(chunk)})
         q = d.get('query', {})
         hop = {}
         for k in ('normalized', 'redirects'):
@@ -50,20 +71,24 @@ def lookup(titles):
                 res[t] = None; continue
             th = p.get('thumbnail', {}).get('source')
             desc = p.get('description', '')
-            res[t] = (p['title'], th, desc) if th and OK_DESC.search(desc or 'series') else None
+            ok = th and OK_DESC.search(desc or 'series') and same_show(t, p['title'])
+            res[t] = (p['title'], th, desc) if ok else None
         time.sleep(0.5)
     return res
 
+def same_show(asked, got):
+    a, g = norm(asked), norm(got)
+    if not a or not g: return False
+    if a in g or g in a: return True
+    A, G = set(a.split()) - {'the', 'a', 'and', 'of'}, set(g.split()) - {'the', 'a', 'and', 'of'}
+    return len(A & G) >= max(1, round(0.6 * len(A)))
+
 def variants(s):
     t, y = s['title'], s.get('year')
-    film = s['type'] == 'Movie or special'
-    v = []
-    if film:
-        if y: v.append(f'{t} ({y} film)')
-        v += [f'{t} (film)', f'{t} (animated film)']
-    if y: v += [f'{t} ({y} TV series)', f'{t} ({y} animated series)']
-    v += [f'{t} (TV series)', f'{t} (animated series)', f'{t} (Indian TV series)', f'{t} (anime)']
-    if t.startswith('The '): v.append(t[4:])
+    if s['type'] == 'Movie or special':
+        v = ([f'{t} ({y} film)'] if y else []) + [f'{t} (film)']
+    else:
+        v = ([f'{t} ({y} TV series)'] if y else []) + [f'{t} (TV series)']
     return v
 
 def norm(x):
@@ -71,18 +96,29 @@ def norm(x):
 
 def search(s):
     kind = 'film' if s['type'] == 'Movie or special' else 'television series'
-    d = get({'action': 'query', 'list': 'search', 'srlimit': 5,
-             'srsearch': f"{s['title']} {s.get('year') or ''} {kind}"})
+    d = get({'action': 'query', 'generator': 'search', 'gsrlimit': 5,
+             'gsrsearch': f"{s['title']} {s.get('year') or ''} {kind}",
+             'prop': 'pageimages|pageprops|description', 'piprop': 'thumbnail',
+             'pithumbsize': 330, 'pilicense': 'any', 'ppprop': 'disambiguation'})
     want = norm(s['title'])
-    for h in d.get('query', {}).get('search', []):
-        if norm(h['title']) == want or norm(h['title']).startswith(want + ' '):
-            r = lookup([h['title']]).get(h['title'])
-            if r: return r
+    pages = sorted(d.get('query', {}).get('pages', []), key=lambda p: p.get('index', 99))
+    for p in pages:
+        if norm(p['title']) == want or norm(p['title']).startswith(want + ' '):
+            th = p.get('thumbnail', {}).get('source'); desc = p.get('description', '')
+            if th and 'disambiguation' not in p.get('pageprops', {}) and OK_DESC.search(desc or 'series'):
+                return (p['title'], th, desc)
     return None
 
 def save(sid, thumb):
-    req = urllib.request.Request(thumb, headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=60) as r: raw = r.read()
+    # thumbnails are served from upload.wikimedia.org under the same path
+    for i in range(6):
+        try:
+            req = urllib.request.Request(thumb, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=60) as r: raw = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == 5: raise
+            ra = e.headers.get('retry-after'); time.sleep(int(ra) + 1 if ra and ra.isdigit() else 10)
     im = Image.open(io.BytesIO(raw))
     im = im.convert('RGBA') if im.mode in ('P', 'LA') else im
     if im.mode == 'RGBA':
@@ -97,7 +133,7 @@ def main():
     shows = [s for s in json.load(open(os.path.join(SITE, 'data.json'))) if s['type'] != 'Block or slot']
     pj = os.path.join(SITE, 'posters.json')
     posters = json.load(open(pj)) if os.path.exists(pj) else {}
-    todo = [s for s in shows if s['id'] not in posters]
+    todo = [s for s in shows if s['id'] not in posters and s['id'] not in EXCLUDE]
     found = {}
     first = lookup([s['title'] for s in todo])
     for s in todo:
@@ -108,23 +144,37 @@ def main():
     for s in rest:
         for v in vmap[s['id']]:
             if second.get(v): found[s['id']] = second[v]; break
-    for s in [s for s in todo if s['id'] not in found]:
-        r = search(s)
-        if r: found[s['id']] = r
-        time.sleep(0.3)
+    print('after title lookups:', len(found), file=sys.stderr, flush=True)
+    if os.environ.get('SEARCH'):
+        for s in [s for s in todo if s['id'] not in found]:
+            r = search(s)
+            if r: found[s['id']] = r
+    # Record every match first, so the page can show the Wikimedia picture
+    # until a local copy is saved.
     for s in todo:
         r = found.get(s['id'])
         if not r: continue
         page, thumb, _ = r
-        try: w, h = save(s['id'], thumb)
-        except Exception as e: print('skip', s['id'], e, file=sys.stderr); continue
+        thumb = re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', thumb.split('?')[0])
         fname = urllib.parse.unquote(thumb.split('/')[-2]) if '/thumb/' in thumb else urllib.parse.unquote(thumb.split('/')[-1])
-        posters[s['id']] = {'w': w, 'h': h, 'page': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(page.replace(' ', '_')),
+        posters[s['id']] = {'src': thumb, 'page': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(page.replace(' ', '_')),
                             'file': 'https://en.wikipedia.org/wiki/File:' + urllib.parse.quote(fname)}
-        time.sleep(0.2)
+        f = os.path.join(OUT, s['id'] + '.jpg')
+        if os.path.exists(f):
+            with Image.open(f) as im: posters[s['id']].update(w=im.width, h=im.height, local=True)
+    json.dump(posters, open(pj, 'w'), indent=0, sort_keys=True)
+    if os.environ.get('NO_DOWNLOAD'): return
+    for sid, P in sorted(posters.items()):
+        if P.get('local') and os.path.exists(os.path.join(OUT, sid + '.jpg')): continue
+        try: w, h = save(sid, P['src'])
+        except Exception as e: print('skip', sid, e, file=sys.stderr, flush=True); continue
+        P.update(w=w, h=h, local=True)
+        json.dump(posters, open(pj, 'w'), indent=0, sort_keys=True)
+        print('saved', sid, file=sys.stderr, flush=True)
+        time.sleep(IMG_PACE)
     json.dump(posters, open(pj, 'w'), indent=0, sort_keys=True)
     miss = [s['title'] for s in shows if s['id'] not in posters]
-    print(f'{len(posters)} of {len(shows)} shows have a picture')
+    print(f'{len(posters)} of {len(shows)} shows have a picture, {sum(1 for p in posters.values() if p.get("local"))} saved in assets')
     open(os.path.join(SITE, 'tools', 'missing.txt'), 'w').write('\n'.join(miss) + '\n')
 
 if __name__ == '__main__':
