@@ -215,6 +215,11 @@
 "src": "https://upload.wikimedia.org/wikipedia/en/4/4c/AroundTheWorldIn80DaysDvdCover.jpg",
 "w": 180
 },
+"aryamaan-brahmaand-ka-yodha": {
+"file": "https://en.wikipedia.org/wiki/File:Aryaman_Still.jpg",
+"page": "https://en.wikipedia.org/wiki/Aryamaan_%E2%80%93_Brahmaand_Ka_Yodha",
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6a/Aryaman_Still.jpg/330px-Aryaman_Still.jpg"
+},
 "astro-boy": {
 "file": "https://en.wikipedia.org/wiki/File:Astro_Boy-08.jpg",
 "h": 240,
@@ -1199,6 +1204,14 @@
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Gilligan%27s_Island_text_logo.svg/330px-Gilligan%27s_Island_text_logo.svg.png",
 "w": 180
 },
+"gon": {
+"file": "https://en.wikipedia.org/wiki/File:Gonagain.jpg",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Gon_%28manga%29",
+"src": "https://upload.wikimedia.org/wikipedia/en/6/6f/Gonagain.jpg",
+"w": 180
+},
 "goosebumps": {
 "file": "https://en.wikipedia.org/wiki/File:Goosebumps_%28book_series%29_logo.svg",
 "h": 240,
@@ -1327,12 +1340,28 @@
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hero_108_logo.svg/330px-Hero_108_logo.svg.png",
 "w": 180
 },
+"hero-bhakti-hi-shakti-hai": {
+"file": "https://en.wikipedia.org/wiki/File:Hero_Bhakti_Hi_Shakti_Hai.jpg",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Hero_%E2%80%93_Bhakti_Hi_Shakti_Hai",
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/06/Hero_Bhakti_Hi_Shakti_Hai.jpg/330px-Hero_Bhakti_Hi_Shakti_Hai.jpg",
+"w": 180
+},
 "heroman": {
 "file": "https://en.wikipedia.org/wiki/File:Heroman_Vol_1.png",
 "h": 240,
 "local": true,
 "page": "https://en.wikipedia.org/wiki/Heroman",
 "src": "https://upload.wikimedia.org/wikipedia/en/d/d5/Heroman_Vol_1.png",
+"w": 180
+},
+"hi-5": {
+"file": "https://en.wikipedia.org/wiki/File:Hi-5_Logo_2009.png",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Hi-5_%28Australian_TV_series%29",
+"src": "https://upload.wikimedia.org/wikipedia/en/1/14/Hi-5_Logo_2009.png",
 "w": 180
 },
 "hi-hi-puffy-amiyumi": {
@@ -1525,6 +1554,14 @@
 "local": true,
 "page": "https://en.wikipedia.org/wiki/Johnny_Bravo",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Johnny_Bravo_series_logo.png/330px-Johnny_Bravo_series_logo.png",
+"w": 180
+},
+"johnny-goes-to-bollywood": {
+"file": "https://en.wikipedia.org/wiki/File:JohnnyBravoGoestoBollywoodImage.jpg",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Johnny_Bravo_Goes_to_Bollywood",
+"src": "https://upload.wikimedia.org/wikipedia/en/e/e7/JohnnyBravoGoestoBollywoodImage.jpg",
 "w": 180
 },
 "johnny-test": {
@@ -1874,6 +1911,14 @@
 "local": true,
 "page": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show",
 "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Looney_Tunes_Show_logo.svg/330px-The_Looney_Tunes_Show_logo.svg.png",
+"w": 180
+},
+"luckyman": {
+"file": "https://en.wikipedia.org/wiki/File:LuckymanAnimePoster.jpg",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/List_of_Tottemo%21_Luckyman_episodes",
+"src": "https://upload.wikimedia.org/wikipedia/en/e/eb/LuckymanAnimePoster.jpg",
 "w": 180
 },
 "magi-nation": {
@@ -2596,6 +2641,14 @@
 "src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Randy_Cunnigham_title_card.jpg/330px-Randy_Cunnigham_title_card.jpg",
 "w": 180
 },
+"rat-man": {
+"file": "https://en.wikipedia.org/wiki/File:Rat-Man_logo.png",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Rat-Man_%28comics%29",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Rat-Man_logo.png/330px-Rat-Man_logo.png",
+"w": 180
+},
 "ratz": {
 "file": "https://en.wikipedia.org/wiki/File:Ratz_logo.jpg",
 "h": 240,
@@ -2932,6 +2985,14 @@
 "local": true,
 "page": "https://en.wikipedia.org/wiki/Skunk_Fu%21",
 "src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2d/Skunk_Fu%21.png/330px-Skunk_Fu%21.png",
+"w": 180
+},
+"sky-high": {
+"file": "https://en.wikipedia.org/wiki/File:Sky_High_movie_poster.jpg",
+"h": 240,
+"local": true,
+"page": "https://en.wikipedia.org/wiki/Sky_High_%282005_film%29",
+"src": "https://upload.wikimedia.org/wikipedia/en/2/29/Sky_High_movie_poster.jpg",
 "w": 180
 },
 "skyland": {
@@ -3533,6 +3594,11 @@
 "page": "https://en.wikipedia.org/wiki/Two_More_Eggs",
 "src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Two_More_Eggs.jpg/330px-Two_More_Eggs.jpg",
 "w": 180
+},
+"two-of-a-kind": {
+"file": "https://en.wikipedia.org/wiki/File:Two_of_a_Kind_%28Miller-Boyett_TV_series%29.svg",
+"page": "https://en.wikipedia.org/wiki/Two_of_a_Kind_%28American_TV_series%29",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Two_of_a_Kind_%28Miller-Boyett_TV_series%29.svg/330px-Two_of_a_Kind_%28Miller-Boyett_TV_series%29.svg.png"
 },
 "ultimate-book-of-spells": {
 "file": "https://en.wikipedia.org/wiki/File:Ultimate_Book_of_Spells_title.jpg",
