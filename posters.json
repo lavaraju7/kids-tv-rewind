@@ -3624,6 +3624,14 @@
 "src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Ultra_B_Manga_Cover.jpg",
 "w": 180
 },
+"ultraman-tiga": {
+"file": "https://commons.wikimedia.org/wiki/File:Ultraman_tiga_logo.svg",
+"h": 240,
+"local": true,
+"page": "https://www.wikidata.org/wiki/Q2531930",
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Ultraman_tiga_logo.svg/330px-Ultraman_tiga_logo.svg.png",
+"w": 180
+},
 "ultraman-towards-the-future": {
 "file": "https://en.wikipedia.org/wiki/File:Ultraman_Towards_The_Future_Title_Card.png",
 "h": 240,
