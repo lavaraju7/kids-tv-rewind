@@ -14,7 +14,7 @@ API = 'https://en.wikipedia.org/w/api.php'
 UA = 'kids-tv-rewind-static-site/1.0 (poster thumbnails for a personal fan page)'
 OUT = os.path.join(SITE, 'assets', 'posters')
 WIDTH, HEIGHT = 180, 240  # every saved picture is this size (3:4, fits the page's tiles)
-IMG_PACE = 8  # seconds between picture downloads; Wikimedia blocks bursts for ten minutes
+IMG_PACE = 3  # seconds between picture downloads; Wikimedia blocks bursts for ten minutes
 # Matches checked by hand and found to show the wrong thing
 EXCLUDE = {'batman', 'incredible-hulk', 'krypto-the-superdog'}
 PACE = 4  # seconds between API calls, to stay within Wikimedia's rate limits
@@ -123,16 +123,35 @@ def reshape(im):
     bg.paste(fg, ((WIDTH - fg.width) // 2, (HEIGHT - fg.height) // 2))
     return bg
 
+def candidates(src):
+    """The given picture link, then the same file at other thumbnail sizes."""
+    out = [src]
+    m = re.match(r'^(https://upload\.wikimedia\.org/wikipedia/[^/]+)/thumb/(\w/\w\w/([^/]+))/\d+px-(.+)$', src)
+    if m:
+        base, path, name, tail = m.groups()
+        out += [f'{base}/thumb/{path}/{w}px-{tail}' for w in (250, 500, 120)]
+        if not name.lower().endswith(('.svg', '.webp', '.tif', '.tiff', '.pdf')): out.append(f'{base}/{path}')
+    else:
+        m = re.match(r'^(https://upload\.wikimedia\.org/wikipedia/[^/]+)/(\w/\w\w/([^/]+))$', src)
+        if m:
+            base, path, name = m.groups()
+            ext = '.png' if name.lower().endswith(('.svg', '.tif', '.tiff')) else ''
+            out += [f'{base}/thumb/{path}/{w}px-{name}{ext}' for w in (330, 250, 500)]
+    return [u for i, u in enumerate(out) if u not in out[:i]]
+
 def save(sid, thumb):
     # thumbnails are served from upload.wikimedia.org under the same path
-    for i in range(6):
+    raw = None
+    for url in candidates(thumb):
         try:
-            req = urllib.request.Request(thumb, headers={'User-Agent': UA})
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
             with urllib.request.urlopen(req, timeout=60) as r: raw = r.read()
             break
         except urllib.error.HTTPError as e:
-            if e.code != 429 or i == 5: raise
-            ra = e.headers.get('retry-after'); time.sleep(int(ra) + 1 if ra and ra.isdigit() else 10)
+            # Wikimedia refuses some sizes of some files (429); try another size.
+            if e.code not in (429, 404): raise
+            time.sleep(2)
+    if raw is None: raise RuntimeError('every size refused')
     im = Image.open(io.BytesIO(raw))
     im = im.convert('RGBA') if im.mode in ('P', 'LA') else im
     if im.mode == 'RGBA':
