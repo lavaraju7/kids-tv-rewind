@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kids' TV rewind</title>
+<meta name="claude:search" content="A searchable archive of about 640 cartoons, anime, live-action shows and movies that aired on Cartoon Network, Pogo, Toon Disney/Jetix, Disney XD and Kushi TV in India from 2000 to 2014. Each show lists its runs per channel with dates and audio languages, ratings, short descriptions and where to stream it now. You can group by show, channel or language and mark shows as nostalgia, watch now, watched or later. Looks like a bright retro TV guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14121c);--ink:light-dark(#16131f,#f4f1ff);--soft:light-dark(#5b566b,#b9b3cc);
+--hero:light-dark(#ffd23f,#2a2350);--heroInk:light-dark(#16131f,#ffe27a);
+--card:light-dark(#ffffff,#1d1a29);--line:light-dark(#e6e1f0,#332e45);--chip:light-dark(#f3f0fa,#2a2639);
+--pink:#ff3d7f;--blue:light-dark(#2b59ff,#7d97ff);
+--cn:light-dark(#16131f,#f4f1ff);--cnInk:light-dark(#fff,#16131f);--pogo:#ff7a00;--jetix:#1fa84a;--dxd:#0096d6;--kushi:#e0007a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+a{color:var(--blue)}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--hero);color:var(--heroInk)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(34px,5.4vw,54px);font-weight:800}
+.hero p{font-size:17px;max-width:60ch;margin:12px 0 0}
+.tv{width:100%;max-width:560px;display:block;margin:0 auto}
+.tv text{font-family:"Baloo 2",sans-serif}
+.knobs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.knob{border:0;border-radius:999px;padding:10px 16px;min-height:44px;font:800 15px Nunito,sans-serif;cursor:pointer;color:#fff;display:flex;gap:8px;align-items:center}
+.knob b{font-weight:800;opacity:.85}
+.knob[aria-pressed=true]{outline:3px solid var(--heroInk);outline-offset:2px}
+.k-all{background:var(--pink)}.k-cn{background:var(--cn);color:var(--cnInk)}.k-pogo{background:var(--pogo)}.k-jetix{background:var(--jetix)}.k-dxd{background:var(--dxd)}.k-kushi{background:var(--kushi)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search],select{font:600 16px Nunito,sans-serif;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px}
+input[type=search]{flex:1 1 220px}
+.seg{display:flex;border:2px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:var(--card);color:var(--ink);font:800 14px Nunito,sans-serif;padding:0 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.status{font-size:14px;color:var(--soft);width:100%}
+main.band{padding-top:20px}
+.grp{margin:28px 0 8px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.grp h2{font-size:clamp(26px,3.4vw,36px)}
+.grp span{color:var(--soft);font-weight:700}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;gap:12px;align-items:flex-start}
+.tile{flex:none;width:64px;height:84px;border-radius:12px;display:grid;place-items:center;align-content:center;gap:2px;font:800 24px "Baloo 2",sans-serif;color:#fff;text-decoration:none}
+.top h3{font-size:21px}
+.nat{font:600 17px/1.3 "Baloo 2",Nunito,sans-serif;color:var(--soft);margin-top:2px}
+.meta{font-size:14px;color:var(--soft);margin-top:2px}
+.rate{display:inline-block;background:var(--ink);color:var(--bg);border-radius:8px;padding:0 7px;font-weight:800;font-size:13px;margin-left:4px}
+.desc{margin:0;font-size:15px}
+.runs{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.runs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;font-size:14px}
+.ch{border-radius:8px;padding:1px 8px;font-weight:800;font-size:13px;color:#fff;white-space:nowrap}
+.c-cn{background:var(--cn);color:var(--cnInk)}.c-pogo{background:var(--pogo)}.c-jetix{background:var(--jetix)}.c-dxd{background:var(--dxd)}.c-kushi{background:var(--kushi)}
+.unk{color:var(--soft)}
+.lang{display:block;color:var(--soft);font-size:13px}
+.stream{font-size:14px;background:var(--chip);border-radius:12px;padding:8px 10px}
+.stream b{display:block;font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:700}
+.marks{display:flex;flex-wrap:wrap;gap:6px;border-top:2px dashed var(--line);padding-top:10px}
+.marks button{border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;font:800 13px Nunito,sans-serif;min-height:38px;padding:0 12px;cursor:pointer}
+.marks button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.marks .nost[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.more{margin:16px 0 0;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;font:800 15px Nunito,sans-serif;min-height:44px;padding:0 20px;cursor:pointer}
+.empty{padding:40px 0;color:var(--soft);font-size:17px}
+footer.band{background:var(--chip);font-size:14px;color:var(--soft)}
+footer p{max-width:80ch;margin:0 0 10px}
+@media(prefers-reduced-motion:no-preference){.knob,.marks button{transition:transform .12s}.knob:active,.marks button:active{transform:scale(.96)}}
+.tile .pic{font:700 10px Nunito,sans-serif;opacity:.85}
+.tile.has-img{padding:0;overflow:hidden;background:var(--chip)!important}
+.tile.has-img img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1>Every show you grew up with, from 2000 to 2014</h1>
+   <p id="lead">About 640 cartoons, anime, live-action shows and movies from Cartoon Network, Pogo, Toon Disney/Jetix, Disney XD and Kushi TV in India. Mark your favourites, then see where to watch them now.</p>
+   <div class="knobs" id="knobs" role="group" aria-label="Pick a channel"></div>
+  </div>
+  <svg class="tv" id="tv" viewBox="0 0 560 420" role="img" aria-label="A retro television showing how many shows are in the list">
+   <defs>
+    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b59ff"/><stop offset="1" stop-color="#ff3d7f"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b3d"/><stop offset="1" stop-color="#d9481f"/></linearGradient>
+   </defs>
+   <line x1="230" y1="70" x2="160" y2="6" stroke="#16131f" stroke-width="7" stroke-linecap="round"/>
+   <line x1="290" y1="70" x2="370" y2="2" stroke="#16131f" stroke-width="7" stroke-linecap="round"/>
+   <ellipse cx="280" cy="406" rx="230" ry="12" fill="#16131f" opacity=".18"/>
+   <rect x="120" y="370" width="40" height="34" rx="8" fill="#16131f"/><rect x="400" y="370" width="40" height="34" rx="8" fill="#16131f"/>
+   <rect x="30" y="64" width="500" height="316" rx="42" fill="url(#wood)"/>
+   <rect x="30" y="64" width="500" height="20" rx="10" fill="#fff" opacity=".18"/>
+   <rect x="58" y="94" width="350" height="256" rx="36" fill="#16131f"/>
+   <rect x="72" y="108" width="322" height="228" rx="30" fill="url(#scr)"/>
+   <path d="M90 130 Q180 116 250 124" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".25" fill="none"/>
+   <text id="tvNum" x="233" y="228" text-anchor="middle" font-size="86" font-weight="800" fill="#fff">646</text>
+   <text id="tvLab" x="233" y="276" text-anchor="middle" font-size="26" font-weight="600" fill="#fff">shows on 5 channels</text>
+   <rect x="426" y="94" width="82" height="256" rx="18" fill="#16131f" opacity=".85"/>
+   <circle cx="467" cy="146" r="26" fill="#ffd23f"/><rect x="463" y="122" width="8" height="24" rx="4" fill="#16131f"/>
+   <circle cx="467" cy="218" r="20" fill="#fff"/><rect x="464" y="200" width="6" height="18" rx="3" fill="#16131f" transform="rotate(40 467 218)"/>
+   <g fill="#ffd23f" opacity=".7"><rect x="440" y="270" width="54" height="6" rx="3"/><rect x="440" y="284" width="54" height="6" rx="3"/><rect x="440" y="298" width="54" height="6" rx="3"/><rect x="440" y="312" width="54" height="6" rx="3"/></g>
+  </svg>
+ </div>
+</header>
+
+<div class="bar">
+ <div class="wrap">
+  <input type="search" id="q" placeholder="Search a show, like Ben 10 or Shaktimaan" aria-label="Search shows">
+  <div class="seg" role="group" aria-label="Group by" id="grpBy">
+   <button data-g="show" aria-pressed="true">By show</button><button data-g="channel" aria-pressed="false">By channel</button><button data-g="lang" aria-pressed="false">By language</button>
+  </div>
+  <select id="mark" aria-label="Filter by my marks">
+   <option value="">All shows</option><option value="nost">My nostalgia</option><option value="now">Want to watch now</option><option value="done">Watched</option><option value="later">Watch in future</option><option value="stream">Streaming in India now</option>
+  </select>
+  <select id="type" aria-label="Filter by kind">
+   <option value="">Every kind</option><option>Cartoon</option><option>Anime</option><option>Indian show</option><option>Live action</option><option>Movie or special</option><option>Block or slot</option>
+  </select>
+  <div class="status" id="status" aria-live="polite">Loading the list…</div>
+ </div>
+</div>
+
+<main class="band"><div class="wrap" id="list"></div></main>
+
+<footer class="band"><div class="wrap">
+ <p><strong>How to read a run.</strong> Each channel line is one stretch on air in India. Where a source gave a date, it is shown. Where none did, the line says so and gives the channel's own on-air years, so you know the earliest and latest it could have been. The year under the title is when the show first came out anywhere.</p>
+ <p><strong>Languages</strong> are the audio tracks each channel offered at the time: Cartoon Network India in English, Hindi and Telugu; Toon Disney/Jetix in English, Tamil and Telugu, with Hindi from September 2005; Disney XD in English, Hindi, Tamil and Telugu; Kushi TV in Telugu; Pogo in English and Hindi. Not every show was dubbed into every track.</p>
+ <p><strong>Streaming, seasons and ratings</strong> come from JustWatch India, checked in December 2026. I checked every show except a few with very general names, and <span id="nStream">some</span> are streaming somewhere in India now. "Not streaming in India" means JustWatch lists the show with no service in India. "Not listed" means JustWatch India has no page for it. Ratings and season counts appear only where JustWatch showed them. Every card also links to a search on Wikipedia, IMDb and JustWatch India.</p>
+ <p><strong>Indian-language names</strong> are shown for <span id="nNat">some</span> shows: mostly Indian shows, written in the script of their Hindi or Telugu title. Most dubbed foreign cartoons aired under their English names, and I found no source for separate Tamil or Telugu titles.</p>
+ <p><strong>Pictures.</strong> Show pictures are small copies of the lead image on each show's English Wikipedia article, kept in this site's assets folder. Tap a picture, or <em>Picture source</em>, to see its file page, author and licence on Wikipedia. Shows with no picture found get a coloured tile that opens a picture search.</p>
+ <p><strong>Your marks</strong> are saved to your Claude account when you're signed in, so they follow you to other devices, and also in this browser.</p>
+ <p>Sources: Wikipedia's channel lists, the Cartoon Network fan wiki, Indiantelevision.com, exchange4media and other Indian TV news, and JustWatch India.</p>
+</div></footer>
+
+<script>
+{
+const CH={cn:{n:'Cartoon Network',l:['English','Hindi','Telugu']},pogo:{n:'Pogo',l:['English','Hindi']},jetix:{n:'Toon Disney / Jetix',l:['English','Tamil','Telugu','Hindi (from Sep 2005)']},dxd:{n:'Disney XD',l:['English','Hindi','Tamil','Telugu']},kushi:{n:'Kushi TV',l:['Telugu']}};
+const ORDER=['cn','pogo','jetix','dxd','kushi'];
+const LANGS=['English','Hindi','Tamil','Telugu'];
+const TILE=['#ff3d7f','#2b59ff','#ff7a00','#1fa84a','#0096d6','#e0007a','#7a3cff','#16131f'];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc=encodeURIComponent;
+let posters={},shows=[],st={q:'',g:'show',mark:'',type:'',ch:''},shown={},marks={},db=null,uid=null,sync='Saved in this browser';
+const LS='kidstv-marks-v1';
+try{marks=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){marks={}}
+const saveLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(marks))}catch(e){}};
+
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
+function initials(t){const w=t.replace(/^The /,'').split(/[\s:]+/).filter(x=>/[A-Za-z0-9]/.test(x));return ((w[0]||'')[0]||'')+((w[1]||'')[0]||'')}
+function langsOf(s){const set=new Set();s.runs.forEach(r=>CH[r.ch].l.forEach(l=>set.add(l.replace(/ \(.*/,''))));return [...set]}
+
+function card(s){
+ const m=marks[s.id]||{};
+ const runs=s.runs.slice().sort((a,b)=>ORDER.indexOf(a.ch)-ORDER.indexOf(b.ch)).map(r=>`<li><span class="ch c-${r.ch}">${esc(CH[r.ch].n)}</span><span>${r.dates?esc(r.dates):`<span class="unk">Dates not found (${esc(r.bound)})</span>`}<span class="lang">Channel audio: ${esc(CH[r.ch].l.join(', '))}</span></span></li>`).join('');
+ const wiki='https://en.wikipedia.org/w/index.php?search='+enc(s.title);
+ const imdb='https://www.imdb.com/find/?q='+enc(s.title);
+ const pics='https://www.google.com/search?tbm=isch&q='+enc(s.title+(s.year?' '+s.year:'')+(s.type==='Movie or special'?' poster':' show title card'));
+ const jw=s.jw||('https://www.justwatch.com/in/search?q='+enc(s.title));
+ const meta=[s.type,s.year?'first out '+s.year:'',s.seasons?s.seasons+(s.seasons>1?' seasons':' season'):''].filter(Boolean).join(' · ');
+ const stream=s.stream?`<div class="stream"><b>Where to watch in India now</b>${s.avail?'<strong>'+esc(s.stream)+'</strong>':esc(s.stream)}</div>`:`<div class="stream"><b>Where to watch in India now</b>Not checked yet. <a href="${esc(jw)}" target="_blank" rel="noopener">Look it up on JustWatch India</a></div>`;
+ const btn=(k,v,label)=>`<button data-id="${esc(s.id)}" data-k="${k}" data-v="${v}" aria-pressed="${k==='nost'?!!m.nost:m.status===v}"${k==='nost'?' class="nost"':''}>${label}</button>`;
+ const P=posters[s.id];
+ const tile=P?`<a class="tile has-img" href="${esc(P.file)}" target="_blank" rel="noopener" title="Picture from Wikipedia"><img src="assets/posters/${esc(s.id)}.jpg" width="${P.w}" height="${P.h}" loading="lazy" alt="${esc(s.title)}"></a>`:`<a class="tile" style="background:${TILE[hash(s.title)%TILE.length]}" href="${esc(pics)}" target="_blank" rel="noopener" title="See pictures" aria-label="See pictures of ${esc(s.title)}">${esc(initials(s.title))}<small class="pic">Pictures</small></a>`;
+ return `<article class="card" id="s-${esc(s.id)}">
+ <div class="top">${tile}
+ <div><h3>${esc(s.title)}${s.rating?`<span class="rate" title="IMDb rating on JustWatch">★ ${esc(s.rating)}</span>`:''}</h3>${s.native&&!(s.te&&s.te.name===s.native.name)?`<div class="nat" lang="${esc(s.native.lang)}">${esc(s.native.name)}${s.native.roman?` · ${esc(s.native.roman)}`:''} <small>(${s.native.lang==='te'?'Telugu':'Hindi'}${s.native.src==='you'?', the name you gave':''})</small></div>`:''}${s.te?teLine(s.te):''}<div class="meta">${esc(meta)}${s.notes?' · '+esc(s.notes.join('; ')):''}</div></div></div>
+ ${s.desc?`<p class="desc">${esc(s.desc)}</p>`:''}
+ <ul class="runs">${runs}</ul>
+ ${stream}
+ <div class="links">${P?`<a href="${esc(P.file)}" target="_blank" rel="noopener">Picture source</a>`:''}<a href="${esc(pics)}" target="_blank" rel="noopener">${P?'More pictures':'Pictures'}</a><a href="${esc(wiki)}" target="_blank" rel="noopener">Wikipedia</a><a href="${esc(imdb)}" target="_blank" rel="noopener">IMDb${s.rating?'':' rating'}</a><a href="${esc(jw)}" target="_blank" rel="noopener">JustWatch India</a></div>
+ <div class="marks" role="group" aria-label="My marks for ${esc(s.title)}">${btn('nost',1,'My nostalgia')}${btn('status','now','Watch now')}${btn('status','done','Watched')}${btn('status','later','Watch later')}</div>
+ </article>`;
+}
+
+function match(s){
+ if(st.ch&&!s.runs.some(r=>r.ch===st.ch))return false;
+ if(st.type&&s.type!==st.type)return false;
+ const m=marks[s.id]||{};
+ if(st.mark==='nost'&&!m.nost)return false;
+ if(['now','done','later'].includes(st.mark)&&m.status!==st.mark)return false;
+ if(st.mark==='stream'&&!s.avail)return false;
+ if(st.q){const q=st.q.toLowerCase();if(!(s.title.toLowerCase().includes(q)||(s.desc||'').toLowerCase().includes(q)||(s.native?.name||'').includes(st.q)||(s.native?.roman||'').toLowerCase().includes(q)||(s.te?.name||'').includes(st.q)||(s.te?.roman||'').toLowerCase().includes(q)))return false}
+ return true;
+}
+
+function groups(list){
+ if(st.g==='show'){
+  const by={};list.forEach(s=>{let k=s.title.replace(/^(The|A) /,'')[0].toUpperCase();if(!/[A-Z]/.test(k))k='#';(by[k]=by[k]||[]).push(s)});
+  return Object.keys(by).sort().map(k=>({key:'l-'+k,name:k,items:by[k]}));
+ }
+ if(st.g==='channel')return ORDER.filter(c=>!st.ch||c===st.ch).map(c=>({key:'c-'+c,name:CH[c].n,dot:c,items:list.filter(s=>s.runs.some(r=>r.ch===c))}));
+ return LANGS.map(l=>({key:'g-'+l,name:l,items:list.filter(s=>langsOf(s).includes(l))}));
+}
+
+function teLine(t){const lab=t.st==='confirmed'?'Kushi TV Telugu title':t.st==='likely'?'Kushi TV Telugu title, not confirmed':'On Kushi TV under its English name, not confirmed';return `<div class="nat" lang="te">${t.name?esc(t.name):''}${t.roman?` · ${esc(t.roman)}`:''} <small>(${lab}. Source: ${esc(t.src)})</small></div>`}
+function render(){
+ const list=shows.filter(match);
+ $('tvNum').textContent=list.length;
+ $('tvLab').textContent=st.ch?'shows on '+CH[st.ch].n:(list.length===shows.length?'shows on 5 channels':'shows match');
+ const gs=groups(list).filter(g=>g.items.length);
+ const lim=st.q?1e9:60;
+ $('list').innerHTML=gs.length?gs.map(g=>{const n=shown[g.key]||lim;return `<section><div class="grp"><h2>${g.dot?`<span class="dot c-${g.dot}"></span>`:''}${esc(g.name)}</h2><span>${g.items.length} ${g.items.length===1?'show':'shows'}</span></div><div class="grid">${g.items.slice(0,n).map(card).join('')}</div>${g.items.length>n?`<button class="more" data-more="${esc(g.key)}">Show the other ${g.items.length-n}</button>`:''}</section>`}).join(''):`<p class="empty">No shows match. Try another word or clear the filters.</p>`;
+ status();
+}
+function status(){const n=Object.values(marks).filter(m=>m.nost||m.status).length;$('status').textContent=`${n} ${n===1?'show':'shows'} marked. ${sync}.`}
+
+function knobs(){
+ const cnt=c=>shows.filter(s=>s.runs.some(r=>r.ch===c)).length;
+ $('knobs').innerHTML=`<button class="knob k-all" data-ch="" aria-pressed="${!st.ch}">All <b>${shows.length}</b></button>`+ORDER.map(c=>`<button class="knob k-${c}" data-ch="${c}" aria-pressed="${st.ch===c}">${esc(CH[c].n)} <b>${cnt(c)}</b></button>`).join('');
+}
+
+function setMark(id,k,v){
+ const m={...(marks[id]||{})};
+ if(k==='nost')m.nost=!m.nost;else m.status=m.status===v?'':v;
+ marks[id]=m;saveLocal();
+ const el=document.getElementById('s-'+id);
+ if(el)el.querySelectorAll('.marks button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==='nost'?!!m.nost:m.status===b.dataset.v));
+ if(st.mark&&st.mark!=='stream')render();else status();
+ if(db&&uid)db.doc('data/users/'+uid+'/'+id).set({nost:!!m.nost,status:m.status||'',at:Date.now()}).catch(()=>{sync='Could not save to your account just now; it is kept in this browser';status()});
+}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.k){setMark(b.dataset.id,b.dataset.k,b.dataset.v);return}
+ if(b.dataset.more){shown[b.dataset.more]=1e6;render();return}
+ if('ch' in b.dataset&&b.classList.contains('knob')){st.ch=b.dataset.ch;shown={};knobs();render();return}
+ if(b.dataset.g){st.g=b.dataset.g;shown={};document.querySelectorAll('#grpBy button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}
+});
+let t;$('q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{st.q=e.target.value.trim();shown={};render()},150)});
+$('mark').addEventListener('change',e=>{st.mark=e.target.value;render()});
+$('type').addEventListener('change',e=>{st.type=e.target.value;render()});
+
+addEventListener('claude:export',e=>{e.detail.setRows('#list',shows.map(s=>{const m=marks[s.id]||{};return{Show:s.title,Kind:s.type,'First out':s.year||'',Runs:s.runs.map(r=>CH[r.ch].n+': '+(r.dates||'dates not found')+' ['+CH[r.ch].l.join(', ')+']').join(' | '),Rating:s.rating||'',Seasons:s.seasons||'','Where to watch':s.stream||'not checked',Description:s.desc||'','Indian-language name':s.native?.name||'','Kushi TV Telugu title':s.te?[s.te.name,s.te.roman].filter(Boolean).join(' / ')+' ('+s.te.st+')':'','My nostalgia':m.nost?'yes':'',Status:({now:'Watch now',done:'Watched',later:'Watch later'})[m.status]||'',JustWatch:s.jw||''}}))});
+
+async function connect(){
+ try{
+  if(!window.claude?.use)return;
+  const [d,u]=await Promise.all([claude.use('db'),claude.use('user')]);
+  if(!d||!u)return;
+  uid=await u.id();if(!uid)return;db=d;
+  db.collection('data/users/'+uid).onSnapshot(snap=>{
+   if(snap.metadata?.fromCache&&!snap.docs.length)return;
+   snap.docs.forEach(x=>{const v=x.data();marks[x.id]={nost:!!v.nost,status:v.status||''}});
+   saveLocal();sync='Saved to your Claude account and this browser';
+   if(document.activeElement!==$('q'))render();else status();
+  },()=>{sync='Saved in this browser only (account sync is unavailable)';status()});
+ }catch(e){sync='Saved in this browser only';status()}
+}
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('posters.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,p])=>{posters=p||{};shows=d;$('nStream').textContent=d.filter(x=>x.avail).length;$('nNat').textContent=d.filter(x=>x.native).length;knobs();render();connect()}).catch(()=>{$('status').textContent='The show list could not load. Try reloading the page.'});
+}
+</script>
+</body>
+</html>
