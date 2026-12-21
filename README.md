@@ -6,7 +6,7 @@ It is a plain static page (`index.html` + `data.json`), served by GitHub Pages. 
 
 ## Pictures
 
-Show pictures in `assets/posters/` are small (160px wide) copies of the lead image of each show's English Wikipedia article. `posters.json` records, for each show, the Wikipedia article and the image's file page, where its author and licence are given; the page links each picture to that file page. Many of these are non-free posters or title cards used on Wikipedia under fair use, and they remain the property of their owners.
+Show pictures in `assets/posters/` are small copies (180 by 240 pixels, all the same 3:4 shape) of the lead image of each show's English Wikipedia article. `posters.json` records, for each show, the Wikipedia article and the image's file page, where its author and licence are given; the page links each picture to that file page. Many of these are non-free posters or title cards used on Wikipedia under fair use, and they remain the property of their owners.
 
 To fill in pictures for shows that don't have one yet:
 

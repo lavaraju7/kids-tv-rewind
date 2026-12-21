@@ -353,8 +353,11 @@
 },
 "ben-10-omniverse": {
 "file": "https://en.wikipedia.org/wiki/File:Ben10Omniverse.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ben_10%3A_Omniverse",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d0/Ben10Omniverse.svg/330px-Ben10Omniverse.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d0/Ben10Omniverse.svg/330px-Ben10Omniverse.svg.png",
+"w": 180
 },
 "ben-10-ultimate-alien": {
 "file": "https://en.wikipedia.org/wiki/File:Ben_10_Ultimate_Alien_logo.svg",
@@ -822,408 +825,651 @@
 },
 "dragon-ball-gt": {
 "file": "https://en.wikipedia.org/wiki/File:Dragon_Ball_GT_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Dragon_Ball_GT",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Dragon_Ball_GT_logo.png/330px-Dragon_Ball_GT_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Dragon_Ball_GT_logo.png/330px-Dragon_Ball_GT_logo.png",
+"w": 180
 },
 "dragon-ball-z-kai": {
 "file": "https://en.wikipedia.org/wiki/File:Dragon_Ball_Z_Kai_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Dragon_Ball_Z_Kai",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/db/Dragon_Ball_Z_Kai_logo.png/330px-Dragon_Ball_Z_Kai_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/db/Dragon_Ball_Z_Kai_logo.png/330px-Dragon_Ball_Z_Kai_logo.png",
+"w": 180
 },
 "dragon-booster": {
 "file": "https://en.wikipedia.org/wiki/File:Dragon_booster_titles.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Dragon_Booster",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ef/Dragon_booster_titles.jpg/330px-Dragon_booster_titles.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ef/Dragon_booster_titles.jpg/330px-Dragon_booster_titles.jpg",
+"w": 180
 },
 "dragon-hunters": {
 "file": "https://en.wikipedia.org/wiki/File:Chasseurs_de_dragons_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation%29_poster.webp",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Dragon_Hunters",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Chasseurs_de_dragons_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation%29_poster.webp"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Chasseurs_de_dragons_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation%29_poster.webp",
+"w": 180
 },
 "dragon-tales": {
 "file": "https://en.wikipedia.org/wiki/File:Dragon_Tales_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Dragon_Tales",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Dragon_Tales_logo.svg/330px-Dragon_Tales_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Dragon_Tales_logo.svg/330px-Dragon_Tales_logo.svg.png",
+"w": 180
 },
 "duck-dodgers": {
 "file": "https://en.wikipedia.org/wiki/File:Nasa_mer_daffy.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Duck_Dodgers",
-"src": "https://upload.wikimedia.org/wikipedia/en/1/19/Nasa_mer_daffy.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/1/19/Nasa_mer_daffy.png",
+"w": 180
 },
 "duel-masters": {
 "file": "https://en.wikipedia.org/wiki/File:Duel_Masters_Volume_1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Duel_Masters",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c7/Duel_Masters_Volume_1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c7/Duel_Masters_Volume_1.jpg",
+"w": 180
 },
 "fantastic-four": {
 "file": "https://en.wikipedia.org/wiki/File:Fantastic_Four_%28Marvel_Comics_characters%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fantastic_Four",
-"src": "https://upload.wikimedia.org/wikipedia/en/1/1b/Fantastic_Four_%28Marvel_Comics_characters%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/1/1b/Fantastic_Four_%28Marvel_Comics_characters%29.jpg",
+"w": 180
 },
 "fantastic-max": {
 "file": "https://en.wikipedia.org/wiki/File:Fantastic-max.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fantastic_Max",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9c/Fantastic-max.jpg/330px-Fantastic-max.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9c/Fantastic-max.jpg/330px-Fantastic-max.jpg",
+"w": 180
 },
 "fillmore": {
 "file": "https://en.wikipedia.org/wiki/File:Fillmore%21.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fillmore%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/57/Fillmore%21.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/57/Fillmore%21.png",
+"w": 180
 },
 "fimbles": {
 "file": "https://en.wikipedia.org/wiki/File:Fimbles_2002_Intro_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fimbles",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3b/Fimbles_2002_Intro_Logo.png/330px-Fimbles_2002_Intro_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3b/Fimbles_2002_Intro_Logo.png/330px-Fimbles_2002_Intro_Logo.png",
+"w": 180
 },
 "finding-nemo": {
 "file": "https://en.wikipedia.org/wiki/File:Finding_Nemo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Finding_Nemo",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg",
+"w": 180
 },
 "finger-tips": {
 "file": "https://en.wikipedia.org/wiki/File:Finger_Tips_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Finger_Tips",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/9d/Finger_Tips_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/9d/Finger_Tips_logo.jpg",
+"w": 180
 },
 "fish-police": {
 "file": "https://en.wikipedia.org/wiki/File:Fishpolicecomic.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fish_Police",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/06/Fishpolicecomic.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/06/Fishpolicecomic.jpg",
+"w": 180
 },
 "flintstone-comedy-show": {
 "file": "https://en.wikipedia.org/wiki/File:Hanna-Barbera_0016.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/Hanna-Barbera_0016.jpg/330px-Hanna-Barbera_0016.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/Hanna-Barbera_0016.jpg/330px-Hanna-Barbera_0016.jpg",
+"w": 180
 },
 "flintstone-funnies": {
 "file": "https://en.wikipedia.org/wiki/File:Hanna-Barbera_0016.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/Hanna-Barbera_0016.jpg/330px-Hanna-Barbera_0016.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/Hanna-Barbera_0016.jpg/330px-Hanna-Barbera_0016.jpg",
+"w": 180
 },
 "flintstone-kids": {
 "file": "https://en.wikipedia.org/wiki/File:The_Flintstone_Kids_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Flintstone_Kids",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/The_Flintstone_Kids_logo.svg/330px-The_Flintstone_Kids_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/The_Flintstone_Kids_logo.svg/330px-The_Flintstone_Kids_logo.svg.png",
+"w": 180
 },
 "flintstones": {
 "file": "https://en.wikipedia.org/wiki/File:The_Flintstones_official_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Flintstones",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/The_Flintstones_official_logo.svg/330px-The_Flintstones_official_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/The_Flintstones_official_logo.svg/330px-The_Flintstones_official_logo.svg.png",
+"w": 180
 },
 "flipper": {
 "file": "https://en.wikipedia.org/wiki/File:Flipper_1995_TV_series_title_card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Flipper_%281995_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Flipper_1995_TV_series_title_card.jpg/330px-Flipper_1995_TV_series_title_card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Flipper_1995_TV_series_title_card.jpg/330px-Flipper_1995_TV_series_title_card.jpg",
+"w": 180
 },
 "flubber": {
 "file": "https://en.wikipedia.org/wiki/File:Flubber.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Flubber_%28film%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/82/Flubber.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/82/Flubber.jpg",
+"w": 180
 },
 "foster-s-home-for-imaginary-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Foster%27s_Home_for_Imaginary_Friends_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Foster%27s_Home_for_Imaginary_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Foster%27s_Home_for_Imaginary_Friends_logo.svg/330px-Foster%27s_Home_for_Imaginary_Friends_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Foster%27s_Home_for_Imaginary_Friends_logo.svg/330px-Foster%27s_Home_for_Imaginary_Friends_logo.svg.png",
+"w": 180
 },
 "franklin": {
 "file": "https://en.wikipedia.org/wiki/File:Franklin_turtle.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Franklin_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Franklin_turtle.jpg/330px-Franklin_turtle.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/Franklin_turtle.jpg/330px-Franklin_turtle.jpg",
+"w": 180
 },
 "franny-s-feet": {
 "file": "https://en.wikipedia.org/wiki/File:Frannys_Feet_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Franny%27s_Feet",
-"src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Frannys_Feet_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Frannys_Feet_Logo.png",
+"w": 180
 },
 "fred-flintstone-and-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Fred_Flintstone_and_Friends.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Fred_Flintstone_and_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/2a/Fred_Flintstone_and_Friends.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/2a/Fred_Flintstone_and_Friends.jpg",
+"w": 180
 },
 "g-i-joe-a-real-american-hero": {
 "file": "https://en.wikipedia.org/wiki/File:G.I._Joe_Cartoon_1985_Title.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/G.I._Joe%3A_A_Real_American_Hero_%281983_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e5/G.I._Joe_Cartoon_1985_Title.jpg/330px-G.I._Joe_Cartoon_1985_Title.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e5/G.I._Joe_Cartoon_1985_Title.jpg/330px-G.I._Joe_Cartoon_1985_Title.jpg",
+"w": 180
 },
 "g-i-joe-sigma-6": {
 "file": "https://en.wikipedia.org/wiki/File:GIJS6_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/G.I._Joe%3A_Sigma_6",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/73/GIJS6_logo.jpg/330px-GIJS6_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/73/GIJS6_logo.jpg/330px-GIJS6_logo.jpg",
+"w": 180
 },
 "gadget-and-the-gadgetinis": {
 "file": "https://en.wikipedia.org/wiki/File:Gadget_and_the_Gadgetinis.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Gadget_%26_the_Gadgetinis",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Gadget_and_the_Gadgetinis.jpg/330px-Gadget_and_the_Gadgetinis.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Gadget_and_the_Gadgetinis.jpg/330px-Gadget_and_the_Gadgetinis.jpg",
+"w": 180
 },
 "galactik-football": {
 "file": "https://en.wikipedia.org/wiki/File:The_Snow_Kids.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Galactik_Football",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Snow_Kids.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Snow_Kids.gif",
+"w": 180
 },
 "galli-galli-sim-sim": {
 "file": "https://en.wikipedia.org/wiki/File:Galli_Galli_Sim_Sim_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Galli_Galli_Sim_Sim",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Galli_Galli_Sim_Sim_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Galli_Galli_Sim_Sim_logo.png",
+"w": 180
 },
 "galtar-and-the-golden-lance": {
 "file": "https://en.wikipedia.org/wiki/File:Galtar.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Galtar_and_the_Golden_Lance",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/a0/Galtar.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/a0/Galtar.jpg",
+"w": 180
 },
 "garfield-and-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Garfield_and_Friends_%28title_card%29.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Garfield_and_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f0/Garfield_and_Friends_%28title_card%29.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f0/Garfield_and_Friends_%28title_card%29.gif",
+"w": 180
 },
 "gargoyles": {
 "file": "https://en.wikipedia.org/wiki/File:Gargoyles_1994_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Gargoyles_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gargoyles_1994_logo.svg/330px-Gargoyles_1994_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gargoyles_1994_logo.svg/330px-Gargoyles_1994_logo.svg.png",
+"w": 180
 },
 "gargoyles-the-movie-the-heroes-awaken": {
 "file": "https://en.wikipedia.org/wiki/File:Gargoyles_the_Movie-_The_Heroes_Awaken_FilmPoster.jpeg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Gargoyles_the_Movie%3A_The_Heroes_Awaken",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/87/Gargoyles_the_Movie-_The_Heroes_Awaken_FilmPoster.jpeg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/87/Gargoyles_the_Movie-_The_Heroes_Awaken_FilmPoster.jpeg",
+"w": 180
 },
 "generator-rex": {
 "file": "https://en.wikipedia.org/wiki/File:Generator_Rex_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Generator_Rex",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f8/Generator_Rex_logo.svg/330px-Generator_Rex_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f8/Generator_Rex_logo.svg/330px-Generator_Rex_logo.svg.png",
+"w": 180
 },
 "genie-family": {
 "file": "https://en.wikipedia.org/wiki/File:Hakushon_Daimaou_The_Genie_Family.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Genie_Family",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/49/Hakushon_Daimaou_The_Genie_Family.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/49/Hakushon_Daimaou_The_Genie_Family.jpg",
+"w": 180
 },
 "george-of-the-jungle": {
 "file": "https://en.wikipedia.org/wiki/File:GeorgeOfTheJungleVHS.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/George_of_the_Jungle",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3f/GeorgeOfTheJungleVHS.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3f/GeorgeOfTheJungleVHS.jpg",
+"w": 180
 },
 "george-of-the-jungle-2": {
 "file": "https://en.wikipedia.org/wiki/File:Georgejungle2.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/George_of_the_Jungle_2",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/2f/Georgejungle2.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/2f/Georgejungle2.jpg",
+"w": 180
 },
 "geronimo-stilton": {
 "file": "https://en.wikipedia.org/wiki/File:Geronimo_Stilton-book_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Geronimo_Stilton",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Geronimo_Stilton-book_logo.jpg/330px-Geronimo_Stilton-book_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Geronimo_Stilton-book_logo.jpg/330px-Geronimo_Stilton-book_logo.jpg",
+"w": 180
 },
 "get-ed": {
 "file": "https://en.wikipedia.org/wiki/File:Get_Ed_%28title_card%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Get_Ed",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Get_Ed_%28title_card%29.jpg/330px-Get_Ed_%28title_card%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Get_Ed_%28title_card%29.jpg/330px-Get_Ed_%28title_card%29.jpg",
+"w": 180
 },
 "gilligan-s-island": {
 "file": "https://en.wikipedia.org/wiki/File:Gilligan%27s_Island_text_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Gilligan%27s_Island",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Gilligan%27s_Island_text_logo.svg/330px-Gilligan%27s_Island_text_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Gilligan%27s_Island_text_logo.svg/330px-Gilligan%27s_Island_text_logo.svg.png",
+"w": 180
 },
 "goosebumps": {
 "file": "https://en.wikipedia.org/wiki/File:Goosebumps_%28book_series%29_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Goosebumps",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Goosebumps_%28book_series%29_logo.svg/330px-Goosebumps_%28book_series%29_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Goosebumps_%28book_series%29_logo.svg/330px-Goosebumps_%28book_series%29_logo.svg.png",
+"w": 180
 },
 "gravity-falls": {
 "file": "https://en.wikipedia.org/wiki/File:Gravity_Falls_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Gravity_Falls",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Gravity_Falls_logo.png/330px-Gravity_Falls_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Gravity_Falls_logo.png/330px-Gravity_Falls_logo.png",
+"w": 180
 },
 "green-lantern-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:Green-Lantern-The-Animated-Series.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Green_Lantern%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8e/Green-Lantern-The-Animated-Series.jpg/330px-Green-Lantern-The-Animated-Series.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8e/Green-Lantern-The-Animated-Series.jpg/330px-Green-Lantern-The-Animated-Series.jpg",
+"w": 180
 },
 "grim-adventures-of-billy-and-mandy": {
 "file": "https://en.wikipedia.org/wiki/File:BillyAndMandy.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Grim_Adventures_of_Billy_%26_Mandy",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/BillyAndMandy.png/330px-BillyAndMandy.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/BillyAndMandy.png/330px-BillyAndMandy.png",
+"w": 180
 },
 "grim-and-evil": {
 "file": "https://en.wikipedia.org/wiki/File:Grim_%26_Evil_Logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Grim_%26_Evil",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Grim_%26_Evil_Logo.jpg/330px-Grim_%26_Evil_Logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Grim_%26_Evil_Logo.jpg/330px-Grim_%26_Evil_Logo.jpg",
+"w": 180
 },
 "grossology": {
 "file": "https://en.wikipedia.org/wiki/File:Grossology_%28TV_series%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Grossology_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/25/Grossology_%28TV_series%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/25/Grossology_%28TV_series%29.png",
+"w": 180
 },
 "gutsy-frog": {
 "file": "https://en.wikipedia.org/wiki/File:The_Gutsy_Frog_vol._1.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Gutsy_Frog",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d9/The_Gutsy_Frog_vol._1.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d9/The_Gutsy_Frog_vol._1.png",
+"w": 180
 },
 "halloweentown": {
 "file": "https://en.wikipedia.org/wiki/File:Disney_-_Halloweentown.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Halloweentown_%28film%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/44/Disney_-_Halloweentown.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/44/Disney_-_Halloweentown.jpg",
+"w": 180
 },
 "happy-elf": {
 "file": "https://en.wikipedia.org/wiki/File:The_Happy_Elf.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Happy_Elf",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/85/The_Happy_Elf.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/85/The_Happy_Elf.jpg",
+"w": 180
 },
 "harry-and-his-bucket-full-of-dinosaurs": {
 "file": "https://en.wikipedia.org/wiki/File:Harry_and_his_Bucket_Full_of_Dinosaurs.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Harry_and_His_Bucket_Full_of_Dinosaurs",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/98/Harry_and_his_Bucket_Full_of_Dinosaurs.svg/330px-Harry_and_his_Bucket_Full_of_Dinosaurs.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/98/Harry_and_his_Bucket_Full_of_Dinosaurs.svg/330px-Harry_and_his_Bucket_Full_of_Dinosaurs.svg.png",
+"w": 180
 },
 "harry-potter-films": {
 "file": "https://en.wikipedia.org/wiki/File:Harry_Potter_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Harry_Potter_logo.svg/330px-Harry_Potter_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Harry_Potter_logo.svg/330px-Harry_Potter_logo.svg.png",
+"w": 180
 },
 "harvey-birdman-attorney-at-law": {
 "file": "https://en.wikipedia.org/wiki/File:Harvey_Birdman%2C_Attorney_at_Law.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Harvey_Birdman%2C_Attorney_at_Law",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Harvey_Birdman%2C_Attorney_at_Law.png/330px-Harvey_Birdman%2C_Attorney_at_Law.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Harvey_Birdman%2C_Attorney_at_Law.png/330px-Harvey_Birdman%2C_Attorney_at_Law.png",
+"w": 180
 },
 "he-man-and-the-masters-of-the-universe": {
 "file": "https://en.wikipedia.org/wiki/File:He-Man_and_the_Masters_of_the_Universe_%28logo%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/He-Man_and_the_Masters_of_the_Universe_%28logo%29.jpg/330px-He-Man_and_the_Masters_of_the_Universe_%28logo%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/He-Man_and_the_Masters_of_the_Universe_%28logo%29.jpg/330px-He-Man_and_the_Masters_of_the_Universe_%28logo%29.jpg",
+"w": 180
 },
 "herbie-fully-loaded": {
 "file": "https://en.wikipedia.org/wiki/File:Herbiefl_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Herbie%3A_Fully_Loaded",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Herbiefl_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Herbiefl_poster.jpg",
+"w": 180
 },
 "herculoids": {
 "file": "https://en.wikipedia.org/wiki/File:Herculoid_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Herculoids",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/ca/Herculoid_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/ca/Herculoid_logo.jpg",
+"w": 180
 },
 "hero-108": {
 "file": "https://en.wikipedia.org/wiki/File:Hero_108_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hero%3A_108",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hero_108_logo.svg/330px-Hero_108_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hero_108_logo.svg/330px-Hero_108_logo.svg.png",
+"w": 180
 },
 "heroman": {
 "file": "https://en.wikipedia.org/wiki/File:Heroman_Vol_1.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Heroman",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d5/Heroman_Vol_1.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d5/Heroman_Vol_1.png",
+"w": 180
 },
 "hi-hi-puffy-amiyumi": {
 "file": "https://en.wikipedia.org/wiki/File:Hi_Hi_Puffy_AmiYumi.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hi_Hi_Puffy_AmiYumi",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Hi_Hi_Puffy_AmiYumi.svg/330px-Hi_Hi_Puffy_AmiYumi.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Hi_Hi_Puffy_AmiYumi.svg/330px-Hi_Hi_Puffy_AmiYumi.svg.png",
+"w": 180
 },
 "hikari-sentai-maskman": {
 "file": "https://en.wikipedia.org/wiki/File:Maskman_Title_Card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hikari_Sentai_Maskman",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ea/Maskman_Title_Card.jpg/330px-Maskman_Title_Card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ea/Maskman_Title_Card.jpg/330px-Maskman_Title_Card.jpg",
+"w": 180
 },
 "hollywood-7": {
 "file": "https://en.wikipedia.org/wiki/File:Hollywood7logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hollywood_7",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3f/Hollywood7logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3f/Hollywood7logo.jpg",
+"w": 180
 },
 "home-movies": {
 "file": "https://en.wikipedia.org/wiki/File:Home-Movies.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Home_Movies_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Home-Movies.svg/330px-Home-Movies.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Home-Movies.svg/330px-Home-Movies.svg.png",
+"w": 180
 },
 "hong-kong-phooey": {
 "file": "https://en.wikipedia.org/wiki/File:Hong_Kong_Phooey_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hong_Kong_Phooey",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/26/Hong_Kong_Phooey_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/26/Hong_Kong_Phooey_logo.jpg",
+"w": 180
 },
 "horrid-henry": {
 "file": "https://en.wikipedia.org/wiki/File:Poster_of_Horrid_Henry.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Horrid_Henry_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/1/16/Poster_of_Horrid_Henry.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/1/16/Poster_of_Horrid_Henry.jpg",
+"w": 180
 },
 "hot-wheels-acceleracers": {
 "file": "https://en.wikipedia.org/wiki/File:The_Speed_of_Silence.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hot_Wheels%3A_AcceleRacers",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Speed_of_Silence.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Speed_of_Silence.jpg",
+"w": 180
 },
 "hot-wheels-battle-force-5": {
 "file": "https://en.wikipedia.org/wiki/File:Hot_Wheels_Battle_Force_5_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hot_Wheels_Battle_Force_5",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Hot_Wheels_Battle_Force_5_logo.png/330px-Hot_Wheels_Battle_Force_5_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Hot_Wheels_Battle_Force_5_logo.png/330px-Hot_Wheels_Battle_Force_5_logo.png",
+"w": 180
 },
 "hulk": {
 "file": "https://en.wikipedia.org/wiki/File:Hulk_%28circa_2019%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hulk",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png",
+"w": 180
 },
 "hulk-and-the-agents-of-s-m-a-s-h": {
 "file": "https://en.wikipedia.org/wiki/File:Hulk_and_the_Agents_of_S.M.A.S.H._TV_series_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hulk_and_the_Agents_of_S.M.A.S.H.",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f8/Hulk_and_the_Agents_of_S.M.A.S.H._TV_series_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f8/Hulk_and_the_Agents_of_S.M.A.S.H._TV_series_logo.png",
+"w": 180
 },
 "hum-paanch": {
 "file": "https://en.wikipedia.org/wiki/File:Hum_Paanch.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Hum_Paanch_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Hum_Paanch.jpg/330px-Hum_Paanch.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Hum_Paanch.jpg/330px-Hum_Paanch.jpg",
+"w": 180
 },
 "huntik-secrets-and-seekers": {
 "file": "https://en.wikipedia.org/wiki/File:Rainbow_Huntik_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Huntik%3A_Secrets_%26_Seekers",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/Rainbow_Huntik_logo.svg/330px-Rainbow_Huntik_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/Rainbow_Huntik_logo.svg/330px-Rainbow_Huntik_logo.svg.png",
+"w": 180
 },
 "i-am-weasel": {
 "file": "https://en.wikipedia.org/wiki/File:I_Am_Weasel_intertitle.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/I_Am_Weasel",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/53/I_Am_Weasel_intertitle.png/330px-I_Am_Weasel_intertitle.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/53/I_Am_Weasel_intertitle.png/330px-I_Am_Weasel_intertitle.png",
+"w": 180
 },
 "i-m-in-the-band": {
 "file": "https://en.wikipedia.org/wiki/File:I%27mInTheBandcast.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/I%27m_in_the_Band",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/I%27mInTheBandcast.jpg/330px-I%27mInTheBandcast.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/I%27mInTheBandcast.jpg/330px-I%27mInTheBandcast.jpg",
+"w": 180
 },
 "inazuma-eleven": {
 "file": "https://en.wikipedia.org/wiki/File:Inazuma_Eleven_3games_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Inazuma_Eleven",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Inazuma_Eleven_3games_logo.png/330px-Inazuma_Eleven_3games_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Inazuma_Eleven_3games_logo.png/330px-Inazuma_Eleven_3games_logo.png",
+"w": 180
 },
 "inspector-gadget": {
 "file": "https://en.wikipedia.org/wiki/File:Inspector_Gadget_%28franchise%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Inspector_Gadget",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Inspector_Gadget_%28franchise%29.svg/330px-Inspector_Gadget_%28franchise%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Inspector_Gadget_%28franchise%29.svg/330px-Inspector_Gadget_%28franchise%29.svg.png",
+"w": 180
 },
 "inspector-gadget-s-last-case": {
 "file": "https://en.wikipedia.org/wiki/File:Inspector_Gadget_%28franchise%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Inspector_Gadget",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Inspector_Gadget_%28franchise%29.svg/330px-Inspector_Gadget_%28franchise%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Inspector_Gadget_%28franchise%29.svg/330px-Inspector_Gadget_%28franchise%29.svg.png",
+"w": 180
 },
 "iron-man": {
 "file": "https://en.wikipedia.org/wiki/File:Iron_Man_%28circa_2018%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Iron_Man",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/47/Iron_Man_%28circa_2018%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/47/Iron_Man_%28circa_2018%29.png",
+"w": 180
 },
 "iron-man-armored-adventures": {
 "file": "https://en.wikipedia.org/wiki/File:Iron-Man-Armored-Adventures-Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Iron_Man%3A_Armored_Adventures",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Iron-Man-Armored-Adventures-Logo.png/330px-Iron-Man-Armored-Adventures-Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Iron-Man-Armored-Adventures-Logo.png/330px-Iron-Man-Armored-Adventures-Logo.png",
+"w": 180
 },
 "it-s-alive": {
 "file": "https://en.wikipedia.org/wiki/File:It%27s_Alive%21_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/It%27s_Alive%21_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/It%27s_Alive%21_logo.png/330px-It%27s_Alive%21_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/It%27s_Alive%21_logo.png/330px-It%27s_Alive%21_logo.png",
+"w": 180
 },
 "jetsons": {
 "file": "https://en.wikipedia.org/wiki/File:The_Jetsons_%28television_series_logo%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Jetsons",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Jetsons_%28television_series_logo%29.svg/330px-The_Jetsons_%28television_series_logo%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Jetsons_%28television_series_logo%29.svg/330px-The_Jetsons_%28television_series_logo%29.svg.png",
+"w": 180
 },
 "jimmy-two-shoes": {
 "file": "https://en.wikipedia.org/wiki/File:Jimmy_Two_Shoes_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Jimmy_Two-Shoes",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Jimmy_Two_Shoes_logo.png/330px-Jimmy_Two_Shoes_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Jimmy_Two_Shoes_logo.png/330px-Jimmy_Two_Shoes_logo.png",
+"w": 180
 },
 "johnny-bravo": {
 "file": "https://en.wikipedia.org/wiki/File:Johnny_Bravo_series_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Johnny_Bravo",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Johnny_Bravo_series_logo.png/330px-Johnny_Bravo_series_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Johnny_Bravo_series_logo.png/330px-Johnny_Bravo_series_logo.png",
+"w": 180
 },
 "johnny-test": {
 "file": "https://en.wikipedia.org/wiki/File:Johnny_Test_Title_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Johnny_Test",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1e/Johnny_Test_Title_Logo.png/330px-Johnny_Test_Title_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1e/Johnny_Test_Title_Logo.png/330px-Johnny_Test_Title_Logo.png",
+"w": 180
 },
 "jonny-quest": {
 "file": "https://en.wikipedia.org/wiki/File:Jonny_Quest_-_logo.svg",
@@ -1232,668 +1478,1067 @@
 },
 "josie-and-the-pussycats": {
 "file": "https://en.wikipedia.org/wiki/File:Josie_and_the_Pussycats_%281970_TV_series%29_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Josie_and_the_Pussycats_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Josie_and_the_Pussycats_%281970_TV_series%29_logo.svg/330px-Josie_and_the_Pussycats_%281970_TV_series%29_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Josie_and_the_Pussycats_%281970_TV_series%29_logo.svg/330px-Josie_and_the_Pussycats_%281970_TV_series%29_logo.svg.png",
+"w": 180
 },
 "journey-to-the-west-legends-of-the-monkey-king": {
 "file": "https://en.wikipedia.org/wiki/File:Journey_to_the_West_Legends_of_the_Monkey_King.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Legends_of_the_Monkey_King",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/e7/Journey_to_the_West_Legends_of_the_Monkey_King.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/e7/Journey_to_the_West_Legends_of_the_Monkey_King.jpg",
+"w": 180
 },
 "jumanji": {
 "file": "https://en.wikipedia.org/wiki/File:Jumanji_%28second_logo%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Jumanji",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Jumanji_%28second_logo%29.png/330px-Jumanji_%28second_logo%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Jumanji_%28second_logo%29.png/330px-Jumanji_%28second_logo%29.png",
+"w": 180
 },
 "jungle-book": {
 "file": "https://en.wikipedia.org/wiki/File:Jungle-Book-Opening.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Jungle_Book_%281989_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Jungle-Book-Opening.jpg/330px-Jungle-Book-Opening.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Jungle-Book-Opening.jpg/330px-Jungle-Book-Opening.jpg",
+"w": 180
 },
 "jungle-tales": {
 "file": "https://en.wikipedia.org/wiki/File:Jungle_Tales_7.pdf",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Jungle_Tales",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Jungle_Tales_7.pdf/page1-330px-Jungle_Tales_7.pdf.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Jungle_Tales_7.pdf/page1-330px-Jungle_Tales_7.pdf.jpg",
+"w": 180
 },
 "just-for-laughs-gags": {
 "file": "https://en.wikipedia.org/wiki/File:Just_For_Laughs_Gags.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Just_for_Laughs_Gags",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Just_For_Laughs_Gags.png/330px-Just_For_Laughs_Gags.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Just_For_Laughs_Gags.png/330px-Just_For_Laughs_Gags.png",
+"w": 180
 },
 "just-mohabbat": {
 "file": "https://en.wikipedia.org/wiki/File:Vlcsnap-2011-06-29-12h15m26s45.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Just_Mohabbat",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/86/Vlcsnap-2011-06-29-12h15m26s45.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/86/Vlcsnap-2011-06-29-12h15m26s45.png",
+"w": 180
 },
 "justice-league": {
 "file": "https://en.wikipedia.org/wiki/File:JLA-AlexRoss.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Justice_League",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/JLA-AlexRoss.jpg/330px-JLA-AlexRoss.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/JLA-AlexRoss.jpg/330px-JLA-AlexRoss.jpg",
+"w": 180
 },
 "justice-league-unlimited": {
 "file": "https://en.wikipedia.org/wiki/File:Justice_League_Unlimited_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Justice_League_Unlimited",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1e/Justice_League_Unlimited_logo.png/330px-Justice_League_Unlimited_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1e/Justice_League_Unlimited_logo.png/330px-Justice_League_Unlimited_logo.png",
+"w": 180
 },
 "kaiketsu-zorori": {
 "file": "https://en.wikipedia.org/wiki/File:Kaiketsu_Zorori_vol01.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kaiketsu_Zorori",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/63/Kaiketsu_Zorori_vol01.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/63/Kaiketsu_Zorori_vol01.jpg",
+"w": 180
 },
 "kiba": {
 "file": "https://en.wikipedia.org/wiki/File:KibaTVseries.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kiba_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/KibaTVseries.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/KibaTVseries.jpg",
+"w": 180
 },
 "kick-buttowski-suburban-daredevil": {
 "file": "https://en.wikipedia.org/wiki/File:Kick_Buttowski-_Suburban_Daredevil_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kick_Buttowski%3A_Suburban_Daredevil",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Kick_Buttowski-_Suburban_Daredevil_logo.png/330px-Kick_Buttowski-_Suburban_Daredevil_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Kick_Buttowski-_Suburban_Daredevil_logo.png/330px-Kick_Buttowski-_Suburban_Daredevil_logo.png",
+"w": 180
 },
 "kickin-it": {
 "file": "https://en.wikipedia.org/wiki/File:Disney_Kickin%27_It.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kickin%27_It",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Disney_Kickin%27_It.png/330px-Disney_Kickin%27_It.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Disney_Kickin%27_It.png/330px-Disney_Kickin%27_It.png",
+"w": 180
 },
 "kid-vs-kat": {
 "file": "https://en.wikipedia.org/wiki/File:KidvsKatlogo.PNG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kid_vs._Kat",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/34/KidvsKatlogo.PNG"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/34/KidvsKatlogo.PNG",
+"w": 180
 },
 "kikoriki": {
 "file": "https://en.wikipedia.org/wiki/File:Kikoriki_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/KikoRiki",
-"src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kikoriki_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kikoriki_logo.png",
+"w": 180
 },
 "kim-possible": {
 "file": "https://en.wikipedia.org/wiki/File:Kim_Possible_%28Disney_television_logo%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kim_Possible",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kim_Possible_%28Disney_television_logo%29.svg/330px-Kim_Possible_%28Disney_television_logo%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kim_Possible_%28Disney_television_logo%29.svg/330px-Kim_Possible_%28Disney_television_logo%29.svg.png",
+"w": 180
 },
 "kimba-the-white-lion": {
 "file": "https://en.wikipedia.org/wiki/File:Kimba_the_White_Lion_%28Ultra_Edition_DVD_art%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kimba_the_White_Lion",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/Kimba_the_White_Lion_%28Ultra_Edition_DVD_art%29.jpg/330px-Kimba_the_White_Lion_%28Ultra_Edition_DVD_art%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/Kimba_the_White_Lion_%28Ultra_Edition_DVD_art%29.jpg/330px-Kimba_the_White_Lion_%28Ultra_Edition_DVD_art%29.jpg",
+"w": 180
 },
 "kipper": {
 "file": "https://en.wikipedia.org/wiki/File:Kipper_the_dog.JPG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kipper_the_Dog",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/Kipper_the_dog.JPG/330px-Kipper_the_dog.JPG"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/Kipper_the_dog.JPG/330px-Kipper_the_dog.JPG",
+"w": 180
 },
 "kirby-right-back-at-ya": {
 "file": "https://en.wikipedia.org/wiki/File:Kirbygroupsmall.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kirby%3A_Right_Back_at_Ya%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Kirbygroupsmall.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Kirbygroupsmall.jpg",
+"w": 180
 },
 "kiteretsu": {
 "file": "https://en.wikipedia.org/wiki/File:KiteretsuDaihyakka-vol1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kiteretsu_Daihyakka",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/KiteretsuDaihyakka-vol1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/KiteretsuDaihyakka-vol1.jpg",
+"w": 180
 },
 "koala-brothers": {
 "file": "https://en.wikipedia.org/wiki/File:Koala_Brothers.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Koala_Brothers",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Koala_Brothers.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/8d/Koala_Brothers.png",
+"w": 180
 },
 "kochikame": {
 "file": "https://en.wikipedia.org/wiki/File:Kochikame_vol1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/KochiKame%3A_Tokyo_Beat_Cops",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/41/Kochikame_vol1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/41/Kochikame_vol1.jpg",
+"w": 180
 },
 "kong-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:Kong-_The_Animated_Series_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kong%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Kong-_The_Animated_Series_logo.png/330px-Kong-_The_Animated_Series_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Kong-_The_Animated_Series_logo.png/330px-Kong-_The_Animated_Series_logo.png",
+"w": 180
 },
 "krish-trish-and-baltiboy": {
 "file": "https://en.wikipedia.org/wiki/File:Krish%2C_Trish_and_Baltiboy.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Krish%2C_Trish_and_Baltiboy",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/ec/Krish%2C_Trish_and_Baltiboy.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/ec/Krish%2C_Trish_and_Baltiboy.jpg",
+"w": 180
 },
 "krrish": {
 "file": "https://en.wikipedia.org/wiki/File:Krrish_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Krrish",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Krrish_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Krrish_poster.jpg",
+"w": 180
 },
 "kumbh-karan": {
 "file": "https://en.wikipedia.org/wiki/File:Kumbhkarantitle.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Kumbh_Karan",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Kumbhkarantitle.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Kumbhkarantitle.gif",
+"w": 180
 },
 "l-a-7": {
 "file": "https://en.wikipedia.org/wiki/File:L.A.7logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/L.A._7",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/37/L.A.7logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/37/L.A.7logo.jpg",
+"w": 180
 },
 "land-before-time": {
 "file": "https://en.wikipedia.org/wiki/File:The_Land_Before_Time_%28TV_series%29_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Land_Before_Time_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e1/The_Land_Before_Time_%28TV_series%29_logo.png/330px-The_Land_Before_Time_%28TV_series%29_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e1/The_Land_Before_Time_%28TV_series%29_logo.png/330px-The_Land_Before_Time_%28TV_series%29_logo.png",
+"w": 180
 },
 "league-of-super-evil": {
 "file": "https://en.wikipedia.org/wiki/File:League_of_Super_Evil_Title_Card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/League_of_Super_Evil",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/League_of_Super_Evil_Title_Card.jpg/330px-League_of_Super_Evil_Title_Card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/League_of_Super_Evil_Title_Card.jpg/330px-League_of_Super_Evil_Title_Card.jpg",
+"w": 180
 },
 "legend-of-buddha": {
 "file": "https://en.wikipedia.org/wiki/File:The_Legend_of_Buddha.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Legend_of_Buddha",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/04/The_Legend_of_Buddha.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/04/The_Legend_of_Buddha.jpg",
+"w": 180
 },
 "legend-of-tarzan": {
 "file": "https://en.wikipedia.org/wiki/File:The_Legend_of_Tarzan_%28TV_series%29%2C_title_card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Legend_of_Tarzan_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/The_Legend_of_Tarzan_%28TV_series%29%2C_title_card.png/330px-The_Legend_of_Tarzan_%28TV_series%29%2C_title_card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/The_Legend_of_Tarzan_%28TV_series%29%2C_title_card.png/330px-The_Legend_of_Tarzan_%28TV_series%29%2C_title_card.png",
+"w": 180
 },
 "legend-of-the-dragon": {
 "file": "https://en.wikipedia.org/wiki/File:Legend_of_the_Dragon_%28BKN_International_TV_series%29.webp",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Legend_of_the_Dragon_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Legend_of_the_Dragon_%28BKN_International_TV_series%29.webp/330px-Legend_of_the_Dragon_%28BKN_International_TV_series%29.webp"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Legend_of_the_Dragon_%28BKN_International_TV_series%29.webp/330px-Legend_of_the_Dragon_%28BKN_International_TV_series%29.webp",
+"w": 180
 },
 "legends-of-chima": {
 "file": "https://en.wikipedia.org/wiki/File:Legends_of_Chima_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Legends_of_Chima",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/bf/Legends_of_Chima_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/bf/Legends_of_Chima_logo.png",
+"w": 180
 },
 "life-and-times-of-juniper-lee": {
 "file": "https://en.wikipedia.org/wiki/File:The_Life_and_Times_of_Juniper_Lee_%28logo%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Life_and_Times_of_Juniper_Lee",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/11/The_Life_and_Times_of_Juniper_Lee_%28logo%29.jpg/330px-The_Life_and_Times_of_Juniper_Lee_%28logo%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/11/The_Life_and_Times_of_Juniper_Lee_%28logo%29.jpg/330px-The_Life_and_Times_of_Juniper_Lee_%28logo%29.jpg",
+"w": 180
 },
 "lion-king": {
 "file": "https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Lion_King",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg",
+"w": 180
 },
 "little-krishna": {
 "file": "https://en.wikipedia.org/wiki/File:Little_Krishna_Poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Little_Krishna",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b6/Little_Krishna_Poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b6/Little_Krishna_Poster.jpg",
+"w": 180
 },
 "lois-and-clark-the-new-adventures-of-superman": {
 "file": "https://en.wikipedia.org/wiki/File:Lois_%26_Clark%2C_The_New_Adventures_of_Superman_%281993_television_series%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Lois_%26_Clark%3A_The_New_Adventures_of_Superman",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Lois_%26_Clark%2C_The_New_Adventures_of_Superman_%281993_television_series%29.svg/330px-Lois_%26_Clark%2C_The_New_Adventures_of_Superman_%281993_television_series%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Lois_%26_Clark%2C_The_New_Adventures_of_Superman_%281993_television_series%29.svg/330px-Lois_%26_Clark%2C_The_New_Adventures_of_Superman_%281993_television_series%29.svg.png",
+"w": 180
 },
 "loonatics-unleashed": {
 "file": "https://en.wikipedia.org/wiki/File:Loonatics_Unleashed.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Loonatics_Unleashed",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Loonatics_Unleashed.svg/330px-Loonatics_Unleashed.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Loonatics_Unleashed.svg/330px-Loonatics_Unleashed.svg.png",
+"w": 180
 },
 "looney-tunes": {
 "file": "https://en.wikipedia.org/wiki/File:Looney_Tunes_2024.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Looney_Tunes",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Looney_Tunes_2024.svg/330px-Looney_Tunes_2024.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Looney_Tunes_2024.svg/330px-Looney_Tunes_2024.svg.png",
+"w": 180
 },
 "looney-tunes-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_Looney_Tunes_Show_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Looney_Tunes_Show_logo.svg/330px-The_Looney_Tunes_Show_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Looney_Tunes_Show_logo.svg/330px-The_Looney_Tunes_Show_logo.svg.png",
+"w": 180
 },
 "magi-nation": {
 "file": "https://en.wikipedia.org/wiki/File:Magi-Nation.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Magi-Nation_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/dd/Magi-Nation.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/dd/Magi-Nation.png",
+"w": 180
 },
 "magic-wonderland": {
 "file": "https://en.wikipedia.org/wiki/File:Magic_Wonderland_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Magic_Wonderland",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/0e/Magic_Wonderland_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/0e/Magic_Wonderland_poster.jpg",
+"w": 180
 },
 "make-way-for-noddy": {
 "file": "https://en.wikipedia.org/wiki/File:Make_Way_for_Noddy.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Make_Way_for_Noddy",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Make_Way_for_Noddy.png/330px-Make_Way_for_Noddy.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Make_Way_for_Noddy.png/330px-Make_Way_for_Noddy.png",
+"w": 180
 },
 "malgudi-days": {
 "file": "https://en.wikipedia.org/wiki/File:DVD_Cover_of_Malgudi_Days.jpeg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Malgudi_Days_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/ea/DVD_Cover_of_Malgudi_Days.jpeg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/ea/DVD_Cover_of_Malgudi_Days.jpeg",
+"w": 180
 },
 "martha-speaks": {
 "file": "https://en.wikipedia.org/wiki/File:InTheNewsMarthaLogo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Martha_Speaks_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/93/InTheNewsMarthaLogo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/93/InTheNewsMarthaLogo.png",
+"w": 180
 },
 "martin-mystery": {
 "file": "https://en.wikipedia.org/wiki/File:Martin_Mystery_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Martin_Mystery",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Martin_Mystery_Logo.png/330px-Martin_Mystery_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Martin_Mystery_Logo.png/330px-Martin_Mystery_Logo.png",
+"w": 180
 },
 "marvelous-misadventures-of-flapjack": {
 "file": "https://en.wikipedia.org/wiki/File:Flapjack_logo_02.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Marvelous_Misadventures_of_Flapjack",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Flapjack_logo_02.png/330px-Flapjack_logo_02.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Flapjack_logo_02.png/330px-Flapjack_logo_02.png",
+"w": 180
 },
 "mask-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:The_Mask_-_Animated_Series.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Mask%3A_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/The_Mask_-_Animated_Series.png/330px-The_Mask_-_Animated_Series.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/The_Mask_-_Animated_Series.png/330px-The_Mask_-_Animated_Series.png",
+"w": 180
 },
 "max-steel": {
 "file": "https://en.wikipedia.org/wiki/File:Maxsteel_simpletext_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Max_Steel",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Maxsteel_simpletext_logo.png/330px-Maxsteel_simpletext_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Maxsteel_simpletext_logo.png/330px-Maxsteel_simpletext_logo.png",
+"w": 180
 },
 "maya-the-bee": {
 "file": "https://en.wikipedia.org/wiki/File:Maya_the_Bee_Series.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Maya_the_Bee_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Maya_the_Bee_Series.png/330px-Maya_the_Bee_Series.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Maya_the_Bee_Series.png/330px-Maya_the_Bee_Series.png",
+"w": 180
 },
 "megas-xlr": {
 "file": "https://en.wikipedia.org/wiki/File:Megas_XLR_Logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Megas_XLR",
-"src": "https://upload.wikimedia.org/wikipedia/en/1/15/Megas_XLR_Logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/1/15/Megas_XLR_Logo.jpg",
+"w": 180
 },
 "men-in-black-the-series": {
 "file": "https://en.wikipedia.org/wiki/File:Men_in_Black_-_The_Series.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Men_in_Black%3A_The_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Men_in_Black_-_The_Series.svg/330px-Men_in_Black_-_The_Series.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Men_in_Black_-_The_Series.svg/330px-Men_in_Black_-_The_Series.svg.png",
+"w": 180
 },
 "miami-7": {
 "file": "https://en.wikipedia.org/wiki/File:Miami7logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Miami_7",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/ff/Miami7logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/ff/Miami7logo.jpg",
+"w": 180
 },
 "miffy-and-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Miffy_and_Friends_Logo_Noggin.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Miffy_and_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/5b/Miffy_and_Friends_Logo_Noggin.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/5b/Miffy_and_Friends_Logo_Noggin.png",
+"w": 180
 },
 "mighty-morphin-power-rangers": {
 "file": "https://en.wikipedia.org/wiki/File:Mighty_Morphin_Power_Rangers_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Mighty_Morphin_Power_Rangers_logo.png/330px-Mighty_Morphin_Power_Rangers_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Mighty_Morphin_Power_Rangers_logo.png/330px-Mighty_Morphin_Power_Rangers_logo.png",
+"w": 180
 },
 "mike-lu-and-og": {
 "file": "https://en.wikipedia.org/wiki/File:MikeLuandOg.JPG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mike%2C_Lu_%26_Og",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/fd/MikeLuandOg.JPG"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/fd/MikeLuandOg.JPG",
+"w": 180
 },
 "mirmo": {
 "file": "https://en.wikipedia.org/wiki/File:Mirmo%21_volume_1.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mirmo%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/67/Mirmo%21_volume_1.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/67/Mirmo%21_volume_1.png",
+"w": 180
 },
 "miss-spider-s-sunny-patch-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Miss_Spider%27s_Sunny_Patch_Friends_TV_Show_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Miss_Spider%27s_Sunny_Patch_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/46/Miss_Spider%27s_Sunny_Patch_Friends_TV_Show_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/46/Miss_Spider%27s_Sunny_Patch_Friends_TV_Show_Logo.png",
+"w": 180
 },
 "mixels": {
 "file": "https://en.wikipedia.org/wiki/File:Mixeltvshowlogo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mixels",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Mixeltvshowlogo.png/330px-Mixeltvshowlogo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Mixeltvshowlogo.png/330px-Mixeltvshowlogo.png",
+"w": 180
 },
 "mobile-suit-gundam": {
 "file": "https://en.wikipedia.org/wiki/File:MOBILESUITGUNDAMPoster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d5/MOBILESUITGUNDAMPoster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d5/MOBILESUITGUNDAMPoster.jpg",
+"w": 180
 },
 "moby-dick-and-mighty-mightor": {
 "file": "https://en.wikipedia.org/wiki/File:MobyDickAndMightyMightor.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Moby_Dick_and_Mighty_Mightor",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/MobyDickAndMightyMightor.jpg/330px-MobyDickAndMightyMightor.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/MobyDickAndMightyMightor.jpg/330px-MobyDickAndMightyMightor.jpg",
+"w": 180
 },
 "mojacko": {
 "file": "https://en.wikipedia.org/wiki/File:Mojacko.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mojacko",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Mojacko.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/fd/Mojacko.jpg",
+"w": 180
 },
 "monster-buster-club": {
 "file": "https://en.wikipedia.org/wiki/File:Monsterbusterclublogovector.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Monster_Buster_Club",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Monsterbusterclublogovector.png/330px-Monsterbusterclublogovector.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Monsterbusterclublogovector.png/330px-Monsterbusterclublogovector.png",
+"w": 180
 },
 "monster-kid": {
 "file": "https://en.wikipedia.org/wiki/File:Kaibutsu-kun.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Monster_Kid",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/67/Kaibutsu-kun.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/67/Kaibutsu-kun.jpg",
+"w": 180
 },
 "monsters-inc": {
 "file": "https://en.wikipedia.org/wiki/File:Monsters_Inc.JPG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Monsters%2C_Inc.",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/63/Monsters_Inc.JPG"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/63/Monsters_Inc.JPG",
+"w": 180
 },
 "motorcity": {
 "file": "https://en.wikipedia.org/wiki/File:Motorcity.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Motorcity_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Motorcity.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Motorcity.png",
+"w": 180
 },
 "moxy-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_Moxy_Show_%28logo%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Moxy_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/67/The_Moxy_Show_%28logo%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/67/The_Moxy_Show_%28logo%29.jpg",
+"w": 180
 },
 "mr-bean": {
 "file": "https://en.wikipedia.org/wiki/File:Mr._bean_title_card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mr._Bean",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/60/Mr._bean_title_card.jpg/330px-Mr._bean_title_card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/60/Mr._bean_title_card.jpg/330px-Mr._bean_title_card.jpg",
+"w": 180
 },
 "mr-bean-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:Mr._Bean_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mr._Bean%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Mr._Bean_logo.svg/330px-Mr._Bean_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Mr._Bean_logo.svg/330px-Mr._Bean_logo.svg.png",
+"w": 180
 },
 "mr-magoo": {
 "file": "https://en.wikipedia.org/wiki/File:MagooAndDog.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Mr._Magoo",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/88/MagooAndDog.jpg/330px-MagooAndDog.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/88/MagooAndDog.jpg/330px-MagooAndDog.jpg",
+"w": 180
 },
 "mr-men-show": {
 "file": "https://en.wikipedia.org/wiki/File:Mr_Men_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Mr._Men_Show",
-"src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mr_Men_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mr_Men_Logo.png",
+"w": 180
 },
 "mucha-lucha": {
 "file": "https://en.wikipedia.org/wiki/File:Mucha_Lucha.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/%C2%A1Mucha_Lucha%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Mucha_Lucha.jpg/330px-Mucha_Lucha.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Mucha_Lucha.jpg/330px-Mucha_Lucha.jpg",
+"w": 180
 },
 "mummy-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:The_Mummy_Animated_Series_Title_Card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Mummy_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Mummy_Animated_Series_Title_Card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Mummy_Animated_Series_Title_Card.jpg",
+"w": 180
 },
 "my-gym-partner-s-a-monkey": {
 "file": "https://en.wikipedia.org/wiki/File:Title-card-Mgpam.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/My_Gym_Partner%27s_a_Monkey",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Title-card-Mgpam.png/330px-Title-card-Mgpam.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Title-card-Mgpam.png/330px-Title-card-Mgpam.png",
+"w": 180
 },
 "my-little-pony-friendship-is-magic": {
 "file": "https://en.wikipedia.org/wiki/File:My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/My_Little_Pony%3A_Friendship_Is_Magic",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg/330px-My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0d/My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg/330px-My_Little_Pony_Friendship_Is_Magic_logo_-_2017.svg.png",
+"w": 180
 },
 "naruto": {
 "file": "https://en.wikipedia.org/wiki/File:NarutoCoverTankobon1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Naruto",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg",
+"w": 180
 },
 "nascar-racers": {
 "file": "https://en.wikipedia.org/wiki/File:Nascar_racers_title.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/NASCAR_Racers",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7f/Nascar_racers_title.png/330px-Nascar_racers_title.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7f/Nascar_racers_title.png/330px-Nascar_racers_title.png",
+"w": 180
 },
 "new-adventures-of-captain-planet": {
 "file": "https://en.wikipedia.org/wiki/File:Captain_Planet_and_the_Planeteers_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Captain_Planet_and_the_Planeteers_logo.png/330px-Captain_Planet_and_the_Planeteers_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Captain_Planet_and_the_Planeteers_logo.png/330px-Captain_Planet_and_the_Planeteers_logo.png",
+"w": 180
 },
 "new-adventures-of-jonny-quest": {
 "file": "https://en.wikipedia.org/wiki/File:Logojonnyquest1986.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Jonny_Quest",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Logojonnyquest1986.svg/330px-Logojonnyquest1986.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Logojonnyquest1986.svg/330px-Logojonnyquest1986.svg.png",
+"w": 180
 },
 "new-batman-adventures": {
 "file": "https://en.wikipedia.org/wiki/File:The_New_Batman_Adventures_%28logo%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Batman_Adventures",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/The_New_Batman_Adventures_%28logo%29.svg/330px-The_New_Batman_Adventures_%28logo%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/The_New_Batman_Adventures_%28logo%29.svg/330px-The_New_Batman_Adventures_%28logo%29.svg.png",
+"w": 180
 },
 "new-fred-and-barney-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_New_Fred_%26_Barney_Show.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Fred_and_Barney_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/7c/The_New_Fred_%26_Barney_Show.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/7c/The_New_Fred_%26_Barney_Show.jpg",
+"w": 180
 },
 "new-scooby-and-scrappy-doo-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_New_Scooby_and_Scrappy-Doo_Show_title.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Scooby_and_Scrappy-Doo_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/The_New_Scooby_and_Scrappy-Doo_Show_title.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/The_New_Scooby_and_Scrappy-Doo_Show_title.jpg",
+"w": 180
 },
 "new-scooby-doo-movies": {
 "file": "https://en.wikipedia.org/wiki/File:Scooby-new-movies.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Scooby-Doo_Movies",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c8/Scooby-new-movies.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c8/Scooby-new-movies.jpg",
+"w": 180
 },
 "new-woody-woodpecker-show": {
 "file": "https://en.wikipedia.org/wiki/File:New_Woody_Wodpecker_Show.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_New_Woody_Woodpecker_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/54/New_Woody_Wodpecker_Show.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/54/New_Woody_Wodpecker_Show.png",
+"w": 180
 },
 "nightmare-room": {
 "file": "https://en.wikipedia.org/wiki/File:The_Nightmare_Room_intertitle.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Nightmare_Room",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/The_Nightmare_Room_intertitle.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/The_Nightmare_Room_intertitle.jpg",
+"w": 180
 },
 "ninja-robots": {
 "file": "https://en.wikipedia.org/wiki/File:NST_ENG_BR_cover.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ninja_Senshi_Tobikage",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/0a/NST_ENG_BR_cover.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/0a/NST_ENG_BR_cover.jpg",
+"w": 180
 },
 "noah-and-saskia": {
 "file": "https://en.wikipedia.org/wiki/File:NoahandSaskia.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Noah_and_Saskia",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/af/NoahandSaskia.png/330px-NoahandSaskia.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/af/NoahandSaskia.png/330px-NoahandSaskia.png",
+"w": 180
 },
 "oban-star-racers": {
 "file": "https://en.wikipedia.org/wiki/File:Oban_promo_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/%C5%8Cban_Star-Racers",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/de/Oban_promo_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/de/Oban_promo_poster.jpg",
+"w": 180
 },
 "oggy-and-the-cockroaches": {
 "file": "https://en.wikipedia.org/wiki/File:Oggy_and_the_Cockroaches_Logo.webp",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Oggy_and_the_Cockroaches",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Oggy_and_the_Cockroaches_Logo.webp/330px-Oggy_and_the_Cockroaches_Logo.webp"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Oggy_and_the_Cockroaches_Logo.webp/330px-Oggy_and_the_Cockroaches_Logo.webp",
+"w": 180
 },
 "one-piece": {
 "file": "https://en.wikipedia.org/wiki/File:One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/One_Piece",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg",
+"w": 180
 },
 "oswald": {
 "file": "https://en.wikipedia.org/wiki/File:Oswald_Logo_2001.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Oswald_%282001_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/Oswald_Logo_2001.svg/330px-Oswald_Logo_2001.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/Oswald_Logo_2001.svg/330px-Oswald_Logo_2001.svg.png",
+"w": 180
 },
 "over-the-garden-wall": {
 "file": "https://en.wikipedia.org/wiki/File:Over_the_Garden_Wall_%28animated_miniseries%29_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Over_the_Garden_Wall",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/82/Over_the_Garden_Wall_%28animated_miniseries%29_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/82/Over_the_Garden_Wall_%28animated_miniseries%29_poster.jpg",
+"w": 180
 },
 "ozzy-and-drix": {
 "file": "https://en.wikipedia.org/wiki/File:Ozzy_and_Drix.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ozzy_%26_Drix",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/eb/Ozzy_and_Drix.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/eb/Ozzy_and_Drix.jpg",
+"w": 180
 },
 "packages-from-planet-x": {
 "file": "https://en.wikipedia.org/wiki/File:Packages_from_Planet_X_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Packages_from_Planet_X",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Packages_from_Planet_X_Logo.png/330px-Packages_from_Planet_X_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Packages_from_Planet_X_Logo.png/330px-Packages_from_Planet_X_Logo.png",
+"w": 180
 },
 "pair-of-kings": {
 "file": "https://en.wikipedia.org/wiki/File:Pair_Of_Kings_3.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pair_of_Kings",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/72/Pair_Of_Kings_3.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/72/Pair_Of_Kings_3.png",
+"w": 180
 },
 "pandavas-the-five-warriors": {
 "file": "https://en.wikipedia.org/wiki/File:Pandavas_The_Five_Warriors.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pandavas%3A_The_Five_Warriors",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/4c/Pandavas_The_Five_Warriors.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/4c/Pandavas_The_Five_Warriors.jpg",
+"w": 180
 },
 "pat-and-stan": {
 "file": "https://en.wikipedia.org/wiki/File:Pat_et_Stanley.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pat_%26_Stan",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/43/Pat_et_Stanley.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/43/Pat_et_Stanley.jpg",
+"w": 180
 },
 "pebbles-and-bamm-bamm-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_Pebbles_and_Bamm-Bamm_Show.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Pebbles_and_Bamm-Bamm_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/83/The_Pebbles_and_Bamm-Bamm_Show.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/83/The_Pebbles_and_Bamm-Bamm_Show.png",
+"w": 180
 },
 "perils-of-penelope-pitstop": {
 "file": "https://en.wikipedia.org/wiki/File:Perils_of_Penelope_Pitstop.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Perils_of_Penelope_Pitstop",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Perils_of_Penelope_Pitstop.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Perils_of_Penelope_Pitstop.jpg",
+"w": 180
 },
 "pet-alien": {
 "file": "https://en.wikipedia.org/wiki/File:Petalien_logo.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pet_Alien",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f4/Petalien_logo.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f4/Petalien_logo.gif",
+"w": 180
 },
 "phineas-and-ferb": {
 "file": "https://en.wikipedia.org/wiki/File:Phineas_and_Ferb_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Phineas_and_Ferb",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Phineas_and_Ferb_logo.svg/330px-Phineas_and_Ferb_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Phineas_and_Ferb_logo.svg/330px-Phineas_and_Ferb_logo.svg.png",
+"w": 180
 },
 "pingu": {
 "file": "https://en.wikipedia.org/wiki/File:Pingu_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pingu",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1b/Pingu_Logo.png/330px-Pingu_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1b/Pingu_Logo.png/330px-Pingu_Logo.png",
+"w": 180
 },
 "pink-panther-and-pals": {
 "file": "https://en.wikipedia.org/wiki/File:PinkPantherandPals.jpeg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pink_Panther_and_Pals",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b6/PinkPantherandPals.jpeg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b6/PinkPantherandPals.jpeg",
+"w": 180
 },
 "pink-panther-show": {
 "file": "https://en.wikipedia.org/wiki/File:Pp_show_03.JPEG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Pink_Panther_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b6/Pp_show_03.JPEG/330px-Pp_show_03.JPEG"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b6/Pp_show_03.JPEG/330px-Pp_show_03.JPEG",
+"w": 180
 },
 "pinky-and-the-brain": {
 "file": "https://en.wikipedia.org/wiki/File:Pinky_and_the_Brain_original_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pinky_and_the_Brain",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Pinky_and_the_Brain_original_logo.svg/330px-Pinky_and_the_Brain_original_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Pinky_and_the_Brain_original_logo.svg/330px-Pinky_and_the_Brain_original_logo.svg.png",
+"w": 180
 },
 "pinky-elmyra-and-the-brain": {
 "file": "https://en.wikipedia.org/wiki/File:Pinky%2C_Elmyra_%26_the_Brain_%28logo%29.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pinky%2C_Elmyra_%26_the_Brain",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Pinky%2C_Elmyra_%26_the_Brain_%28logo%29.svg/330px-Pinky%2C_Elmyra_%26_the_Brain_%28logo%29.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/02/Pinky%2C_Elmyra_%26_the_Brain_%28logo%29.svg/330px-Pinky%2C_Elmyra_%26_the_Brain_%28logo%29.svg.png",
+"w": 180
 },
 "play-with-me-sesame": {
 "file": "https://en.wikipedia.org/wiki/File:Noggin_Play_with_Me_Sesame_Logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Play_with_Me_Sesame",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e7/Noggin_Play_with_Me_Sesame_Logo.jpg/330px-Noggin_Play_with_Me_Sesame_Logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e7/Noggin_Play_with_Me_Sesame_Logo.jpg/330px-Noggin_Play_with_Me_Sesame_Logo.jpg",
+"w": 180
 },
 "plucky-duck-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_Plucky_Duck_Show_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Plucky_Duck_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/The_Plucky_Duck_Show_logo.svg/330px-The_Plucky_Duck_Show_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/The_Plucky_Duck_Show_logo.svg/330px-The_Plucky_Duck_Show_logo.svg.png",
+"w": 180
 },
 "pokemon": {
 "file": "https://en.wikipedia.org/wiki/File:International_Pok%C3%A9mon_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/330px-International_Pok%C3%A9mon_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/330px-International_Pok%C3%A9mon_logo.svg.png",
+"w": 180
 },
 "popeye-and-son": {
 "file": "https://en.wikipedia.org/wiki/File:Popeye_and_Son_titlecard.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Popeye_and_Son",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/Popeye_and_Son_titlecard.png/330px-Popeye_and_Son_titlecard.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/Popeye_and_Son_titlecard.png/330px-Popeye_and_Son_titlecard.png",
+"w": 180
 },
 "popeye-show": {
 "file": "https://en.wikipedia.org/wiki/File:The_Popeye_Show_title_screen.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Popeye_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/69/The_Popeye_Show_title_screen.jpg/330px-The_Popeye_Show_title_screen.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/69/The_Popeye_Show_title_screen.jpg/330px-The_Popeye_Show_title_screen.jpg",
+"w": 180
 },
 "popeye-the-sailor": {
 "file": "https://en.wikipedia.org/wiki/File:Popeye_transparent.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Popeye",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Popeye_transparent.png/330px-Popeye_transparent.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Popeye_transparent.png/330px-Popeye_transparent.png",
+"w": 180
 },
 "porky-pig-show": {
 "file": "https://en.wikipedia.org/wiki/File:Porky_Pig_Show.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Porky_Pig_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/e9/Porky_Pig_Show.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/e9/Porky_Pig_Show.png",
+"w": 180
 },
 "postman-pat": {
 "file": "https://en.wikipedia.org/wiki/File:Postman_Pat_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Postman_Pat",
-"src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Postman_Pat_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Postman_Pat_logo.png",
+"w": 180
 },
 "power-rangers-dino-thunder": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Dino_Thunder_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Dino_Thunder",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3a/PR_Dino_Thunder_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3a/PR_Dino_Thunder_logo.png",
+"w": 180
 },
 "power-rangers-lightspeed-rescue": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Lightspeed_Rescue_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Lightspeed_Rescue",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7b/PR_Lightspeed_Rescue_logo.png/330px-PR_Lightspeed_Rescue_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7b/PR_Lightspeed_Rescue_logo.png/330px-PR_Lightspeed_Rescue_logo.png",
+"w": 180
 },
 "power-rangers-lost-galaxy": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Lost_Galaxy_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Lost_Galaxy",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/79/PR_Lost_Galaxy_logo.png/330px-PR_Lost_Galaxy_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/79/PR_Lost_Galaxy_logo.png/330px-PR_Lost_Galaxy_logo.png",
+"w": 180
 },
 "power-rangers-mystic-force": {
 "file": "https://en.wikipedia.org/wiki/File:Mystic_Force_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Mystic_Force",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Mystic_Force_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Mystic_Force_logo.png",
+"w": 180
 },
 "power-rangers-ninja-storm": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Ninja_Storm_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Ninja_Storm",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/9c/PR_Ninja_Storm_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/9c/PR_Ninja_Storm_logo.png",
+"w": 180
 },
 "power-rangers-operation-overdrive": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Operation_Overdrive_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Operation_Overdrive",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/45/PR_Operation_Overdrive_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/45/PR_Operation_Overdrive_logo.png",
+"w": 180
 },
 "power-rangers-rpm": {
 "file": "https://en.wikipedia.org/wiki/File:PR_RPM_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_RPM",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/ec/PR_RPM_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/ec/PR_RPM_logo.png",
+"w": 180
 },
 "power-rangers-s-p-d": {
 "file": "https://en.wikipedia.org/wiki/File:PR_S.P.D._logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_S.P.D.",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/7d/PR_S.P.D._logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/7d/PR_S.P.D._logo.png",
+"w": 180
 },
 "power-rangers-time-force": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Time_Force_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Time_Force",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/PR_Time_Force_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/PR_Time_Force_logo.png",
+"w": 180
 },
 "power-rangers-wild-force": {
 "file": "https://en.wikipedia.org/wiki/File:PR_Wild_Force_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Power_Rangers_Wild_Force",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/cc/PR_Wild_Force_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/cc/PR_Wild_Force_logo.png",
+"w": 180
 },
 "powerpuff-girls-z": {
 "file": "https://en.wikipedia.org/wiki/File:Powerpuff_Girls_Z_Japanese_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Powerpuff_Girls_Z",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Powerpuff_Girls_Z_Japanese_logo.png/330px-Powerpuff_Girls_Z_Japanese_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Powerpuff_Girls_Z_Japanese_logo.png/330px-Powerpuff_Girls_Z_Japanese_logo.png",
+"w": 180
 },
 "pucca": {
 "file": "https://en.wikipedia.org/wiki/File:Pucca%2C_The_title_character_of_the_franchise.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Pucca",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/Pucca%2C_The_title_character_of_the_franchise.png/330px-Pucca%2C_The_title_character_of_the_franchise.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/Pucca%2C_The_title_character_of_the_franchise.png/330px-Pucca%2C_The_title_character_of_the_franchise.png",
+"w": 180
 },
 "ra-one": {
 "file": "https://en.wikipedia.org/wiki/File:Ra.Oneposter.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ra.One",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/58/Ra.Oneposter.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/58/Ra.Oneposter.jpg",
+"w": 180
 },
 "ramayana-the-legend-of-prince-rama": {
 "file": "https://en.wikipedia.org/wiki/File:Ramayana%2C_The_Legend_of_Prince_Rama.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ramayana%3A_The_Legend_of_Prince_Rama",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/7c/Ramayana%2C_The_Legend_of_Prince_Rama.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/7c/Ramayana%2C_The_Legend_of_Prince_Rama.jpg",
+"w": 180
 },
 "randy-cunningham-9th-grade-ninja": {
 "file": "https://en.wikipedia.org/wiki/File:Randy_Cunnigham_title_card.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Randy_Cunningham%3A_9th_Grade_Ninja",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Randy_Cunnigham_title_card.jpg/330px-Randy_Cunnigham_title_card.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Randy_Cunnigham_title_card.jpg/330px-Randy_Cunnigham_title_card.jpg",
+"w": 180
 },
 "ratz": {
 "file": "https://en.wikipedia.org/wiki/File:Ratz_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ratz_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Ratz_logo.jpg/330px-Ratz_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Ratz_logo.jpg/330px-Ratz_logo.jpg",
+"w": 180
 },
 "real-adventures-of-jonny-quest": {
 "file": "https://en.wikipedia.org/wiki/File:Realadventuresofjonnyquesttitlecard.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Real_Adventures_of_Jonny_Quest",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/56/Realadventuresofjonnyquesttitlecard.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/56/Realadventuresofjonnyquesttitlecard.png",
+"w": 180
 },
 "recess": {
 "file": "https://en.wikipedia.org/wiki/File:Disney%27s_Recess_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Recess_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Disney%27s_Recess_logo.svg/330px-Disney%27s_Recess_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Disney%27s_Recess_logo.svg/330px-Disney%27s_Recess_logo.svg.png",
+"w": 180
 },
 "redakai-conquer-the-kairu": {
 "file": "https://en.wikipedia.org/wiki/File:Redakai-_Conquer_the_Kairu.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Redakai%3A_Conquer_the_Kairu",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/aa/Redakai-_Conquer_the_Kairu.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/aa/Redakai-_Conquer_the_Kairu.jpg",
+"w": 180
 },
 "rescue-force": {
 "file": "https://en.wikipedia.org/wiki/File:RescueForce-titlecard.png",
@@ -1902,143 +2547,227 @@
 },
 "ricochet-rabbit-and-droop-a-long": {
 "file": "https://en.wikipedia.org/wiki/File:Ricochet%26droop-a-long.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ricochet_Rabbit_%26_Droop-a-Long",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/90/Ricochet%26droop-a-long.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/90/Ricochet%26droop-a-long.jpg",
+"w": 180
 },
 "right-on-track": {
 "file": "https://en.wikipedia.org/wiki/File:Right_On_Track_movie_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Right_on_Track",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Right_On_Track_movie_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Right_On_Track_movie_logo.png",
+"w": 180
 },
 "road-runner-show": {
 "file": "https://en.wikipedia.org/wiki/File:TheRoadRunnerShow1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Road_Runner_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/cf/TheRoadRunnerShow1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/cf/TheRoadRunnerShow1.jpg",
+"w": 180
 },
 "roll-no-21": {
 "file": "https://en.wikipedia.org/wiki/File:Title_card_for_the_show_called_Roll_No_21.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Roll_No._21",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/0d/Title_card_for_the_show_called_Roll_No_21.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/0d/Title_card_for_the_show_called_Roll_No_21.jpg",
+"w": 180
 },
 "round-the-twist": {
 "file": "https://en.wikipedia.org/wiki/File:Round_the_Twist.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Round_the_Twist",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/19/Round_the_Twist.png/330px-Round_the_Twist.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/19/Round_the_Twist.png/330px-Round_the_Twist.png",
+"w": 180
 },
 "rubbadubbers": {
 "file": "https://en.wikipedia.org/wiki/File:CBeebies_Rubbadubbers_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Rubbadubbers",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/CBeebies_Rubbadubbers_logo.png/330px-CBeebies_Rubbadubbers_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/CBeebies_Rubbadubbers_logo.png/330px-CBeebies_Rubbadubbers_logo.png",
+"w": 180
 },
 "rupert": {
 "file": "https://en.wikipedia.org/wiki/File:Rupert_TV_series.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Rupert_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/Rupert_TV_series.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d8/Rupert_TV_series.png",
+"w": 180
 },
 "sabrina-down-under": {
 "file": "https://en.wikipedia.org/wiki/File:Sabrina%2C_Down_Under.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sabrina_Down_Under",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Sabrina%2C_Down_Under.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/07/Sabrina%2C_Down_Under.jpg",
+"w": 180
 },
 "sabrina-secrets-of-a-teenage-witch": {
 "file": "https://en.wikipedia.org/wiki/File:SabrinaSecretsofaTeenageWitch.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sabrina%3A_Secrets_of_a_Teenage_Witch",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/08/SabrinaSecretsofaTeenageWitch.jpg/330px-SabrinaSecretsofaTeenageWitch.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/08/SabrinaSecretsofaTeenageWitch.jpg/330px-SabrinaSecretsofaTeenageWitch.jpg",
+"w": 180
 },
 "sabrina-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:SabrinaAnimated.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sabrina%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/85/SabrinaAnimated.png/330px-SabrinaAnimated.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/85/SabrinaAnimated.png/330px-SabrinaAnimated.png",
+"w": 180
 },
 "sabrina-the-teenage-witch": {
 "file": "https://en.wikipedia.org/wiki/File:Sabrina_the_Teen-Age_Witch_1_%28April_1971_Archie_Comics%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sabrina_the_Teenage_Witch",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f5/Sabrina_the_Teen-Age_Witch_1_%28April_1971_Archie_Comics%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f5/Sabrina_the_Teen-Age_Witch_1_%28April_1971_Archie_Comics%29.jpg",
+"w": 180
 },
 "scaredy-squirrel": {
 "file": "https://en.wikipedia.org/wiki/File:Scaredy_Squirrel.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Scaredy_Squirrel",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/83/Scaredy_Squirrel.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/83/Scaredy_Squirrel.jpg",
+"w": 180
 },
 "scooby-doo-and-scrappy-doo": {
 "file": "https://en.wikipedia.org/wiki/File:Scooby_and_scrappy_doo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Scooby-Doo_and_Scrappy-Doo_%281979_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/74/Scooby_and_scrappy_doo.jpg/330px-Scooby_and_scrappy_doo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/74/Scooby_and_scrappy_doo.jpg/330px-Scooby_and_scrappy_doo.jpg",
+"w": 180
 },
 "scooby-doo-mystery-incorporated": {
 "file": "https://en.wikipedia.org/wiki/File:Scooby_doo_mystery_incorporated_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Scooby-Doo%21_Mystery_Incorporated",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/bb/Scooby_doo_mystery_incorporated_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/bb/Scooby_doo_mystery_incorporated_poster.jpg",
+"w": 180
 },
 "scooby-doo-show": {
 "file": "https://en.wikipedia.org/wiki/File:Scooby-doo-show.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Scooby-Doo_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Scooby-doo-show.jpg/330px-Scooby-doo-show.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Scooby-doo-show.jpg/330px-Scooby-doo-show.jpg",
+"w": 180
 },
 "scooby-doo-where-are-you": {
 "file": "https://en.wikipedia.org/wiki/File:Scooby-Doo%2C_Where_Are_You_%28animated_television_series%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Scooby-Doo%2C_Where_Are_You%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/34/Scooby-Doo%2C_Where_Are_You_%28animated_television_series%29.jpg/330px-Scooby-Doo%2C_Where_Are_You_%28animated_television_series%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/34/Scooby-Doo%2C_Where_Are_You_%28animated_television_series%29.jpg/330px-Scooby-Doo%2C_Where_Are_You_%28animated_television_series%29.jpg",
+"w": 180
 },
 "sealab-2021": {
 "file": "https://en.wikipedia.org/wiki/File:Sealab_2021_-_Logotype.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sealab_2021",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sealab_2021_-_Logotype.png/330px-Sealab_2021_-_Logotype.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sealab_2021_-_Logotype.png/330px-Sealab_2021_-_Logotype.png",
+"w": 180
 },
 "secret-mountain-fort-awesome": {
 "file": "https://en.wikipedia.org/wiki/File:Secret_Mountain_Fort_Awesome_logotype.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Secret_Mountain_Fort_Awesome",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Secret_Mountain_Fort_Awesome_logotype.svg/330px-Secret_Mountain_Fort_Awesome_logotype.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Secret_Mountain_Fort_Awesome_logotype.svg/330px-Secret_Mountain_Fort_Awesome_logotype.svg.png",
+"w": 180
 },
 "secret-saturdays": {
 "file": "https://en.wikipedia.org/wiki/File:The_Secret_Saturdays_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Secret_Saturdays",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/The_Secret_Saturdays_logo.png/330px-The_Secret_Saturdays_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/The_Secret_Saturdays_logo.png/330px-The_Secret_Saturdays_logo.png",
+"w": 180
 },
 "shaggy-and-scooby-doo-get-a-clue": {
 "file": "https://en.wikipedia.org/wiki/File:Shaggy_%26_Scooby-Doo_Get_a_Clue%21_Title_Card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shaggy_%26_Scooby-Doo_Get_a_Clue%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/49/Shaggy_%26_Scooby-Doo_Get_a_Clue%21_Title_Card.png/330px-Shaggy_%26_Scooby-Doo_Get_a_Clue%21_Title_Card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/49/Shaggy_%26_Scooby-Doo_Get_a_Clue%21_Title_Card.png/330px-Shaggy_%26_Scooby-Doo_Get_a_Clue%21_Title_Card.png",
+"w": 180
 },
 "shaka-laka-boom-boom": {
 "file": "https://en.wikipedia.org/wiki/File:Shaka_Laka_Boom_Boom%2C_Poster.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shaka_Laka_Boom_Boom",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Shaka_Laka_Boom_Boom%2C_Poster.png/330px-Shaka_Laka_Boom_Boom%2C_Poster.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/dc/Shaka_Laka_Boom_Boom%2C_Poster.png/330px-Shaka_Laka_Boom_Boom%2C_Poster.png",
+"w": 180
 },
 "shaktimaan": {
 "file": "https://en.wikipedia.org/wiki/File:SHAKTIMAAN.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shaktimaan",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/7e/SHAKTIMAAN.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/7e/SHAKTIMAAN.gif",
+"w": 180
 },
 "shazzan": {
 "file": "https://en.wikipedia.org/wiki/File:Shazzan.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shazzan",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Shazzan.jpg/330px-Shazzan.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Shazzan.jpg/330px-Shazzan.jpg",
+"w": 180
 },
 "sheep-in-the-big-city": {
 "file": "https://en.wikipedia.org/wiki/File:Sheep_in_the_Big_City_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sheep_in_the_Big_City",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Sheep_in_the_Big_City_logo.svg/330px-Sheep_in_the_Big_City_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Sheep_in_the_Big_City_logo.svg/330px-Sheep_in_the_Big_City_logo.svg.png",
+"w": 180
 },
 "sherlock-holmes": {
 "file": "https://en.wikipedia.org/wiki/File:Sherlock_Holmes_Portrait_Paget.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
-"src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sherlock_Holmes_Portrait_Paget.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sherlock_Holmes_Portrait_Paget.jpg",
+"w": 180
 },
 "shoebox-zoo": {
 "file": "https://en.wikipedia.org/wiki/File:ShoeboxZoo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shoebox_Zoo",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3b/ShoeboxZoo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3b/ShoeboxZoo.png",
+"w": 180
 },
 "shrek-the-halls": {
 "file": "https://en.wikipedia.org/wiki/File:Shrek_the_Halls_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shrek_the_Halls",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b7/Shrek_the_Halls_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b7/Shrek_the_Halls_poster.jpg",
+"w": 180
 },
 "shuriken-school": {
 "file": "https://en.wikipedia.org/wiki/File:Shuriken_School.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Shuriken_School",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/24/Shuriken_School.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/24/Shuriken_School.png",
+"w": 180
 },
 "sidekick": {
 "file": "https://en.wikipedia.org/wiki/File:1916-04-22%2C_La_Esfera%2C_Aquel_caballero_que_all%C3%AD_ves%2C_Luis_de_Ocharan_%28cropped%29.jpg",
@@ -2047,547 +2776,874 @@
 },
 "silverwing": {
 "file": "https://en.wikipedia.org/wiki/File:Silverwing_Season_Set.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Silverwing_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Silverwing_Season_Set.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Silverwing_Season_Set.jpg",
+"w": 180
 },
 "sinbad-beyond-the-veil-of-mists": {
 "file": "https://en.wikipedia.org/wiki/File:SinbadBTVOM.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sinbad%3A_Beyond_the_Veil_of_Mists",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/4c/SinbadBTVOM.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/4c/SinbadBTVOM.jpg",
+"w": 180
 },
 "sitting-ducks": {
 "file": "https://en.wikipedia.org/wiki/File:Sitting_Ducks_Poster.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sitting_Ducks_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/03/Sitting_Ducks_Poster.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/03/Sitting_Ducks_Poster.png",
+"w": 180
 },
 "skunk-fu": {
 "file": "https://en.wikipedia.org/wiki/File:Skunk_Fu%21.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Skunk_Fu%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2d/Skunk_Fu%21.png/330px-Skunk_Fu%21.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2d/Skunk_Fu%21.png/330px-Skunk_Fu%21.png",
+"w": 180
 },
 "skyland": {
 "file": "https://en.wikipedia.org/wiki/File:Skyland.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Skyland",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/98/Skyland.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/98/Skyland.png",
+"w": 180
 },
 "sleepover-club": {
 "file": "https://en.wikipedia.org/wiki/File:Sleepover_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Sleepover_Club_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/80/Sleepover_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/80/Sleepover_logo.png",
+"w": 180
 },
 "slugterra": {
 "file": "https://en.wikipedia.org/wiki/File:Slugterra_logo_picture.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Slugterra",
-"src": "https://upload.wikimedia.org/wikipedia/en/1/14/Slugterra_logo_picture.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/1/14/Slugterra_logo_picture.png",
+"w": 180
 },
 "smurfs": {
 "file": "https://en.wikipedia.org/wiki/File:The_Smurfs_logo_%282019%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Smurfs",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Smurfs_logo_%282019%29.png/330px-The_Smurfs_logo_%282019%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Smurfs_logo_%282019%29.png/330px-The_Smurfs_logo_%282019%29.png",
+"w": 180
 },
 "so-weird": {
 "file": "https://en.wikipedia.org/wiki/File:Soweird.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/So_Weird",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Soweird.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Soweird.jpg",
+"w": 180
 },
 "sonic-boom": {
 "file": "https://en.wikipedia.org/wiki/File:Sonic_Boom_franchise_and_video_game_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sonic_Boom_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b5/Sonic_Boom_franchise_and_video_game_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b5/Sonic_Boom_franchise_and_video_game_logo.png",
+"w": 180
 },
 "sonic-x": {
 "file": "https://en.wikipedia.org/wiki/File:Sonic_X_English_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sonic_X",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bf/Sonic_X_English_Logo.png/330px-Sonic_X_English_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bf/Sonic_X_English_Logo.png/330px-Sonic_X_English_Logo.png",
+"w": 180
 },
 "space-ghost": {
 "file": "https://en.wikipedia.org/wiki/File:Space_Ghost.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Space_Ghost",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/df/Space_Ghost.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/df/Space_Ghost.png",
+"w": 180
 },
 "space-ghost-coast-to-coast": {
 "file": "https://en.wikipedia.org/wiki/File:Space_Ghost_Coast_to_Coast_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Space_Ghost_Coast_to_Coast",
-"src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Space_Ghost_Coast_to_Coast_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Space_Ghost_Coast_to_Coast_Logo.png",
+"w": 180
 },
 "spectacular-spider-man": {
 "file": "https://en.wikipedia.org/wiki/File:SpecSpiderMag1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Spectacular_Spider-Man",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/SpecSpiderMag1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/SpecSpiderMag1.jpg",
+"w": 180
 },
 "spider-man": {
 "file": "https://en.wikipedia.org/wiki/File:Web_of_Spider-Man_Vol_1_129-1.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Spider-Man",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png",
+"w": 180
 },
 "spider-man-and-his-amazing-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Spider-Man_and_His_Amazing_Friends_%28intertitle%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Spider-Man_and_His_Amazing_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Spider-Man_and_His_Amazing_Friends_%28intertitle%29.jpg/330px-Spider-Man_and_His_Amazing_Friends_%28intertitle%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4e/Spider-Man_and_His_Amazing_Friends_%28intertitle%29.jpg/330px-Spider-Man_and_His_Amazing_Friends_%28intertitle%29.jpg",
+"w": 180
 },
 "spider-man-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:SPIDER-MAN_1994_animated_series_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Spider-Man%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/SPIDER-MAN_1994_animated_series_logo.svg/330px-SPIDER-MAN_1994_animated_series_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/SPIDER-MAN_1994_animated_series_logo.svg/330px-SPIDER-MAN_1994_animated_series_logo.svg.png",
+"w": 180
 },
 "spider-man-the-new-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:Spider-Man_%28Adelaide_Productions%29_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Spider-Man%3A_The_New_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/72/Spider-Man_%28Adelaide_Productions%29_logo.svg/330px-Spider-Man_%28Adelaide_Productions%29_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/72/Spider-Man_%28Adelaide_Productions%29_logo.svg/330px-Spider-Man_%28Adelaide_Productions%29_logo.svg.png",
+"w": 180
 },
 "spider-man-unlimited": {
 "file": "https://en.wikipedia.org/wiki/File:Spider-Man_Unlimited_title_screen.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Spider-Man_Unlimited",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Spider-Man_Unlimited_title_screen.jpg/330px-Spider-Man_Unlimited_title_screen.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Spider-Man_Unlimited_title_screen.jpg/330px-Spider-Man_Unlimited_title_screen.jpg",
+"w": 180
 },
 "splatalot": {
 "file": "https://en.wikipedia.org/wiki/File:Splatalot_%282011_television_series%29_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Splatalot%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Splatalot_%282011_television_series%29_logo.png/330px-Splatalot_%282011_television_series%29_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Splatalot_%282011_television_series%29_logo.png/330px-Splatalot_%282011_television_series%29_logo.png",
+"w": 180
 },
 "spongebob-squarepants": {
 "file": "https://en.wikipedia.org/wiki/File:SpongeBob_SquarePants_logo_by_Nickelodeon.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/22/SpongeBob_SquarePants_logo_by_Nickelodeon.svg/330px-SpongeBob_SquarePants_logo_by_Nickelodeon.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/22/SpongeBob_SquarePants_logo_by_Nickelodeon.svg/330px-SpongeBob_SquarePants_logo_by_Nickelodeon.svg.png",
+"w": 180
 },
 "star-wars-clone-wars": {
 "file": "https://en.wikipedia.org/wiki/File:CloneWarslogo.JPG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Star_Wars%3A_Clone_Wars",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/af/CloneWarslogo.JPG"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/af/CloneWarslogo.JPG",
+"w": 180
 },
 "star-wars-rebels": {
 "file": "https://en.wikipedia.org/wiki/File:Star_Wars_Rebels_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Star_Wars_Rebels",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/Star_Wars_Rebels_logo.png/330px-Star_Wars_Rebels_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/Star_Wars_Rebels_logo.png/330px-Star_Wars_Rebels_logo.png",
+"w": 180
 },
 "star-wars-the-clone-wars": {
 "file": "https://en.wikipedia.org/wiki/File:Star_Wars_The_Clone_Wars.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Clone_Wars",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Star_Wars_The_Clone_Wars.svg/330px-Star_Wars_The_Clone_Wars.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Star_Wars_The_Clone_Wars.svg/330px-Star_Wars_The_Clone_Wars.svg.png",
+"w": 180
 },
 "static-shock": {
 "file": "https://en.wikipedia.org/wiki/File:Static_Shock_%28DC_Comics_animated_series%29_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Static_Shock",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Static_Shock_%28DC_Comics_animated_series%29_logo.svg/330px-Static_Shock_%28DC_Comics_animated_series%29_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ae/Static_Shock_%28DC_Comics_animated_series%29_logo.svg/330px-Static_Shock_%28DC_Comics_animated_series%29_logo.svg.png",
+"w": 180
 },
 "steven-universe": {
 "file": "https://en.wikipedia.org/wiki/File:Steven_Universe_-_Title_Card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Steven_Universe",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/44/Steven_Universe_-_Title_Card.png/330px-Steven_Universe_-_Title_Card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/44/Steven_Universe_-_Title_Card.png/330px-Steven_Universe_-_Title_Card.png",
+"w": 180
 },
 "stickin-around": {
 "file": "https://en.wikipedia.org/wiki/File:Stickin%27_Around_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Stickin%27_Around",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Stickin%27_Around_logo.png/330px-Stickin%27_Around_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Stickin%27_Around_logo.png/330px-Stickin%27_Around_logo.png",
+"w": 180
 },
 "storm-hawks": {
 "file": "https://en.wikipedia.org/wiki/File:Storm_HAWKERS.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Storm_Hawks",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Storm_HAWKERS.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/a3/Storm_HAWKERS.jpg",
+"w": 180
 },
 "strawberry-shortcake": {
 "file": "https://en.wikipedia.org/wiki/File:Strawberry-ShortcakeLife-is-Delicious-Poster-C10314364.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Strawberry_Shortcake",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/e3/Strawberry-ShortcakeLife-is-Delicious-Poster-C10314364.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/e3/Strawberry-ShortcakeLife-is-Delicious-Poster-C10314364.jpg",
+"w": 180
 },
 "strawberry-shortcake-s-berry-bitty-adventures": {
 "file": "https://en.wikipedia.org/wiki/File:Strawberry_Shortcake_BBA_brand_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Strawberry_Shortcake%27s_Berry_Bitty_Adventures",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Strawberry_Shortcake_BBA_brand_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Strawberry_Shortcake_BBA_brand_logo.png",
+"w": 180
 },
 "sunaina": {
 "file": "https://en.wikipedia.org/wiki/File:Sunaina_2008.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sunaina_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Sunaina_2008.png/330px-Sunaina_2008.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Sunaina_2008.png/330px-Sunaina_2008.png",
+"w": 180
 },
 "supa-strikas": {
 "file": "https://en.wikipedia.org/wiki/File:Strikas-Nigeria-Cover.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Supa_Strikas",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Strikas-Nigeria-Cover.gif/330px-Strikas-Nigeria-Cover.gif"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Strikas-Nigeria-Cover.gif/330px-Strikas-Nigeria-Cover.gif",
+"w": 180
 },
 "super-friends": {
 "file": "https://en.wikipedia.org/wiki/File:Super_Friends.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Super_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c0/Super_Friends.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c0/Super_Friends.jpg",
+"w": 180
 },
 "super-hero-squad-show": {
 "file": "https://en.wikipedia.org/wiki/File:Super_Hero_Squad_Show.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Super_Hero_Squad_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c4/Super_Hero_Squad_Show.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c4/Super_Hero_Squad_Show.jpg",
+"w": 180
 },
 "super-robot-monkey-team-hyperforce-go": {
 "file": "https://en.wikipedia.org/wiki/File:Logo_of_Super_Robot_Monkey_Team_Hyperforce_Go%21_on_Disney%2B.webp",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Super_Robot_Monkey_Team_Hyperforce_Go%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c6/Logo_of_Super_Robot_Monkey_Team_Hyperforce_Go%21_on_Disney%2B.webp"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c6/Logo_of_Super_Robot_Monkey_Team_Hyperforce_Go%21_on_Disney%2B.webp",
+"w": 180
 },
 "superman-the-animated-series": {
 "file": "https://en.wikipedia.org/wiki/File:Superman_the_animated_series_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Superman%3A_The_Animated_Series",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fc/Superman_the_animated_series_logo.svg/330px-Superman_the_animated_series_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fc/Superman_the_animated_series_logo.svg/330px-Superman_the_animated_series_logo.svg.png",
+"w": 180
 },
 "swat-kats-the-radical-squadron": {
 "file": "https://en.wikipedia.org/wiki/File:SwatKatsseason2.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/SWAT_Kats%3A_The_Radical_Squadron",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/SwatKatsseason2.jpg/330px-SwatKatsseason2.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/SwatKatsseason2.jpg/330px-SwatKatsseason2.jpg",
+"w": 180
 },
 "sylvester-and-tweety-mysteries": {
 "file": "https://en.wikipedia.org/wiki/File:The_Sylvester_and_Tweety_Mysteries.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Sylvester_%26_Tweety_Mysteries",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Sylvester_and_Tweety_Mysteries.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Sylvester_and_Tweety_Mysteries.jpg",
+"w": 180
 },
 "sym-bionic-titan": {
 "file": "https://en.wikipedia.org/wiki/File:Sym-Bionic_Titan_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Sym-Bionic_Titan",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fd/Sym-Bionic_Titan_logo.svg/330px-Sym-Bionic_Titan_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fd/Sym-Bionic_Titan_logo.svg/330px-Sym-Bionic_Titan_logo.svg.png",
+"w": 180
 },
 "takeshi-s-castle": {
 "file": "https://en.wikipedia.org/wiki/File:Takeshi%27s_Castle_title_card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Takeshi%27s_Castle",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Takeshi%27s_Castle_title_card.png/330px-Takeshi%27s_Castle_title_card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Takeshi%27s_Castle_title_card.png/330px-Takeshi%27s_Castle_title_card.png",
+"w": 180
 },
 "talespin": {
 "file": "https://en.wikipedia.org/wiki/File:DISNEY%27S_Talespin_%28logo%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/TaleSpin",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/79/DISNEY%27S_Talespin_%28logo%29.png/330px-DISNEY%27S_Talespin_%28logo%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/79/DISNEY%27S_Talespin_%28logo%29.png/330px-DISNEY%27S_Talespin_%28logo%29.png",
+"w": 180
 },
 "tarzan": {
 "file": "https://en.wikipedia.org/wiki/File:Tarzan_of_the_Apes_in_color.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tarzan",
-"src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tarzan_of_the_Apes_in_color.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tarzan_of_the_Apes_in_color.jpg",
+"w": 180
 },
 "taz-mania": {
 "file": "https://en.wikipedia.org/wiki/File:Taz-Mania_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Taz-Mania",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Taz-Mania_logo.svg/330px-Taz-Mania_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/2/23/Taz-Mania_logo.svg/330px-Taz-Mania_logo.svg.png",
+"w": 180
 },
 "team-galaxy": {
 "file": "https://en.wikipedia.org/wiki/File:The_Far_Out_Adventures_of_Team_Galaxy.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Team_Galaxy_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/The_Far_Out_Adventures_of_Team_Galaxy.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d2/The_Far_Out_Adventures_of_Team_Galaxy.jpg",
+"w": 180
 },
 "teen-titans": {
 "file": "https://en.wikipedia.org/wiki/File:Titans_01_2023_cover.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Teen_Titans",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f4/Titans_01_2023_cover.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f4/Titans_01_2023_cover.jpg",
+"w": 180
 },
 "teen-titans-go": {
 "file": "https://en.wikipedia.org/wiki/File:Teen_Titans_Go%21_horizontal_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Teen_Titans_Go%21",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Teen_Titans_Go%21_horizontal_logo.svg/330px-Teen_Titans_Go%21_horizontal_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Teen_Titans_Go%21_horizontal_logo.svg/330px-Teen_Titans_Go%21_horizontal_logo.svg.png",
+"w": 180
 },
 "teenage-mutant-ninja-turtles": {
 "file": "https://en.wikipedia.org/wiki/File:TMNT1987Series.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/12/TMNT1987Series.png/330px-TMNT1987Series.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/12/TMNT1987Series.png/330px-TMNT1987Series.png",
+"w": 180
 },
 "teenage-mutant-ninja-turtles-iii": {
 "file": "https://en.wikipedia.org/wiki/File:Teenage_Mutant_Ninja_Turtles_III_%281993_film%29_poster.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_III",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/38/Teenage_Mutant_Ninja_Turtles_III_%281993_film%29_poster.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/38/Teenage_Mutant_Ninja_Turtles_III_%281993_film%29_poster.jpg",
+"w": 180
 },
 "teletubbies": {
 "file": "https://en.wikipedia.org/wiki/File:Teletubbies_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Teletubbies",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Teletubbies_Logo.png/330px-Teletubbies_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Teletubbies_Logo.png/330px-Teletubbies_Logo.png",
+"w": 180
 },
 "thomas-and-friends": {
 "file": "https://en.wikipedia.org/wiki/File:%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Thomas_%26_Friends",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png/330px-%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png/330px-%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png",
+"w": 180
 },
 "thundercats": {
 "file": "https://en.wikipedia.org/wiki/File:Thundercats.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/ThunderCats_%281985_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/e/ea/Thundercats.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/e/ea/Thundercats.png",
+"w": 180
 },
 "time-squad": {
 "file": "https://en.wikipedia.org/wiki/File:Time_Squad_Logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Time_Squad",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f8/Time_Squad_Logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f8/Time_Squad_Logo.jpg",
+"w": 180
 },
 "time-warp-trio": {
 "file": "https://en.wikipedia.org/wiki/File:TimeWarpTrio.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Time_Warp_Trio",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/TimeWarpTrio.png/330px-TimeWarpTrio.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/TimeWarpTrio.png/330px-TimeWarpTrio.png",
+"w": 180
 },
 "timon-and-pumbaa": {
 "file": "https://en.wikipedia.org/wiki/File:Pumbaa.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Timon_and_Pumbaa",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/91/Pumbaa.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/91/Pumbaa.png",
+"w": 180
 },
 "tiny-planets": {
 "file": "https://en.wikipedia.org/wiki/File:Tiny_Planets_title_card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tiny_Planets",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Tiny_Planets_title_card.png/330px-Tiny_Planets_title_card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Tiny_Planets_title_card.png/330px-Tiny_Planets_title_card.png",
+"w": 180
 },
 "tiny-toon-adventures": {
 "file": "https://en.wikipedia.org/wiki/File:Tiny_Toon_Adventures_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tiny_Toon_Adventures",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/cd/Tiny_Toon_Adventures_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/cd/Tiny_Toon_Adventures_logo.png",
+"w": 180
 },
 "titeuf": {
 "file": "https://en.wikipedia.org/wiki/File:Titeuf.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Titeuf",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Titeuf.png/330px-Titeuf.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Titeuf.png/330px-Titeuf.png",
+"w": 180
 },
 "tofus": {
 "file": "https://en.wikipedia.org/wiki/File:Tofus.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Tofus",
-"src": "https://upload.wikimedia.org/wikipedia/en/2/2d/Tofus.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/2/2d/Tofus.jpg",
+"w": 180
 },
 "tom-and-jerry-comedy-show": {
 "file": "https://en.wikipedia.org/wiki/File:Tom_and_jerry_comedy_show_title.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b5/Tom_and_jerry_comedy_show_title.jpg/330px-Tom_and_jerry_comedy_show_title.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b5/Tom_and_jerry_comedy_show_title.jpg/330px-Tom_and_jerry_comedy_show_title.jpg",
+"w": 180
 },
 "tom-and-jerry-in-new-york": {
 "file": "https://en.wikipedia.org/wiki/File:Tom_and_Jerry_in_New_York.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tom_and_Jerry_in_New_York",
-"src": "https://upload.wikimedia.org/wikipedia/en/a/a0/Tom_and_Jerry_in_New_York.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/a/a0/Tom_and_Jerry_in_New_York.jpg",
+"w": 180
 },
 "tom-and-jerry-kids": {
 "file": "https://en.wikipedia.org/wiki/File:Tom%26JerryKidsShowLogo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tom_%26_Jerry_Kids",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Tom%26JerryKidsShowLogo.png/330px-Tom%26JerryKidsShowLogo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Tom%26JerryKidsShowLogo.png/330px-Tom%26JerryKidsShowLogo.png",
+"w": 180
 },
 "tom-and-jerry-show": {
 "file": "https://en.wikipedia.org/wiki/File:Tom_Jerry_Show.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Tom_%26_Jerry_Show_%281975_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/5a/Tom_Jerry_Show.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/5a/Tom_Jerry_Show.jpg",
+"w": 180
 },
 "tom-and-jerry-tales": {
 "file": "https://en.wikipedia.org/wiki/File:Tomandjerrytales.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tom_and_Jerry_Tales",
-"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/Tomandjerrytales.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/b/b0/Tomandjerrytales.jpg",
+"w": 180
 },
 "top-cat": {
 "file": "https://en.wikipedia.org/wiki/File:Top_Cat_%28Hanna-Barbera_Production%29_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Top_Cat",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Top_Cat_%28Hanna-Barbera_Production%29_logo.svg/330px-Top_Cat_%28Hanna-Barbera_Production%29_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Top_Cat_%28Hanna-Barbera_Production%29_logo.svg/330px-Top_Cat_%28Hanna-Barbera_Production%29_logo.svg.png",
+"w": 180
 },
 "total-drama-island": {
 "file": "https://en.wikipedia.org/wiki/File:Total_Drama_Island_%282007%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Total_Drama_Island",
-"src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Total_Drama_Island_%282007%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Total_Drama_Island_%282007%29.png",
+"w": 180
 },
 "transformers-animated": {
 "file": "https://en.wikipedia.org/wiki/File:Transformers_Animated.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Transformers%3A_Animated",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Transformers_Animated.svg/330px-Transformers_Animated.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Transformers_Animated.svg/330px-Transformers_Animated.svg.png",
+"w": 180
 },
 "transformers-armada": {
 "file": "https://en.wikipedia.org/wiki/File:Transformers_Armada_DVD_cover_art.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Transformers%3A_Armada",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/09/Transformers_Armada_DVD_cover_art.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/09/Transformers_Armada_DVD_cover_art.jpg",
+"w": 180
 },
 "transformers-cybertron": {
 "file": "https://en.wikipedia.org/wiki/File:Transformers_Cyberton_DVD_cover_art.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Transformers%3A_Cybertron",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Transformers_Cyberton_DVD_cover_art.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/34/Transformers_Cyberton_DVD_cover_art.jpg",
+"w": 180
 },
 "transformers-energon": {
 "file": "https://en.wikipedia.org/wiki/File:Transformers_Energon_DVD_cover_art.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Transformers%3A_Energon",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/00/Transformers_Energon_DVD_cover_art.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/00/Transformers_Energon_DVD_cover_art.jpg",
+"w": 180
 },
 "transformers-robots-in-disguise": {
 "file": "https://en.wikipedia.org/wiki/File:Transformers_Robots_in_Disguise_DVD_cover_art.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Transformers%3A_Robots_in_Disguise_%282000_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/6a/Transformers_Robots_in_Disguise_DVD_cover_art.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/6a/Transformers_Robots_in_Disguise_DVD_cover_art.jpg",
+"w": 180
 },
 "tron-uprising": {
 "file": "https://en.wikipedia.org/wiki/File:Tron_Uprising_title_card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tron%3A_Uprising",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Tron_Uprising_title_card.png/330px-Tron_Uprising_title_card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Tron_Uprising_title_card.png/330px-Tron_Uprising_title_card.png",
+"w": 180
 },
 "trouble-chocolate": {
 "file": "https://en.wikipedia.org/wiki/File:Trouble_Chocolate_DVD_1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Trouble_Chocolate",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/d7/Trouble_Chocolate_DVD_1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/d7/Trouble_Chocolate_DVD_1.jpg",
+"w": 180
 },
 "tutenstein": {
 "file": "https://en.wikipedia.org/wiki/File:Tutenstein_logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tutenstein",
-"src": "https://upload.wikimedia.org/wikipedia/en/4/43/Tutenstein_logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/4/43/Tutenstein_logo.png",
+"w": 180
 },
 "tweenies": {
 "file": "https://en.wikipedia.org/wiki/File:Tweenies_Logo.webp",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Tweenies",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Tweenies_Logo.webp/330px-Tweenies_Logo.webp"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Tweenies_Logo.webp/330px-Tweenies_Logo.webp",
+"w": 180
 },
 "twisted-whiskers-show": {
 "file": "https://en.wikipedia.org/wiki/File:Twisted_Whiskers_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Twisted_Whiskers_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/75/Twisted_Whiskers_logo.jpg/330px-Twisted_Whiskers_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/75/Twisted_Whiskers_logo.jpg/330px-Twisted_Whiskers_logo.jpg",
+"w": 180
 },
 "two-more-eggs": {
 "file": "https://en.wikipedia.org/wiki/File:Two_More_Eggs.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Two_More_Eggs",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Two_More_Eggs.jpg/330px-Two_More_Eggs.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Two_More_Eggs.jpg/330px-Two_More_Eggs.jpg",
+"w": 180
 },
 "ultimate-book-of-spells": {
 "file": "https://en.wikipedia.org/wiki/File:Ultimate_Book_of_Spells_title.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ultimate_Book_of_Spells",
-"src": "https://upload.wikimedia.org/wikipedia/en/0/08/Ultimate_Book_of_Spells_title.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/0/08/Ultimate_Book_of_Spells_title.jpg",
+"w": 180
 },
 "ultimate-spider-man": {
 "file": "https://en.wikipedia.org/wiki/File:Ultimate_Spider-Man_%28October_2000%29_-1.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/96/Ultimate_Spider-Man_%28October_2000%29_-1.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/96/Ultimate_Spider-Man_%28October_2000%29_-1.jpg",
+"w": 180
 },
 "ultra-b": {
 "file": "https://en.wikipedia.org/wiki/File:Ultra_B_Manga_Cover.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ultra_B",
-"src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Ultra_B_Manga_Cover.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Ultra_B_Manga_Cover.jpg",
+"w": 180
 },
 "ultraman-towards-the-future": {
 "file": "https://en.wikipedia.org/wiki/File:Ultraman_Towards_The_Future_Title_Card.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Ultraman%3A_Towards_the_Future",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/08/Ultraman_Towards_The_Future_Title_Card.png/330px-Ultraman_Towards_The_Future_Title_Card.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/08/Ultraman_Towards_The_Future_Title_Card.png/330px-Ultraman_Towards_The_Future_Title_Card.png",
+"w": 180
 },
 "uncle-grandpa": {
 "file": "https://en.wikipedia.org/wiki/File:Uncle_Grandpa_logotype.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Uncle_Grandpa",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Uncle_Grandpa_logotype.svg/330px-Uncle_Grandpa_logotype.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Uncle_Grandpa_logotype.svg/330px-Uncle_Grandpa_logotype.svg.png",
+"w": 180
 },
 "urban-vermin": {
 "file": "https://en.wikipedia.org/wiki/File:Urban_vermin_glf.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Urban_Vermin",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/68/Urban_vermin_glf.jpg/330px-Urban_vermin_glf.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/6/68/Urban_vermin_glf.jpg/330px-Urban_vermin_glf.jpg",
+"w": 180
 },
 "viva-s-club": {
 "file": "https://en.wikipedia.org/wiki/File:VivaSClublogo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Viva_S_Club",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/VivaSClublogo.jpg/330px-VivaSClublogo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/VivaSClublogo.jpg/330px-VivaSClublogo.jpg",
+"w": 180
 },
 "voltron-force": {
 "file": "https://en.wikipedia.org/wiki/File:Voltron-force.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Voltron_Force",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/83/Voltron-force.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/83/Voltron-force.png",
+"w": 180
 },
 "vr-troopers": {
 "file": "https://en.wikipedia.org/wiki/File:VR_Troopers_%28logo%29.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/VR_Troopers",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/7b/VR_Troopers_%28logo%29.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/7b/VR_Troopers_%28logo%29.png",
+"w": 180
 },
 "w-i-t-c-h": {
 "file": "https://en.wikipedia.org/wiki/File:WITCHposter.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/W.I.T.C.H.",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/df/WITCHposter.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/df/WITCHposter.jpg",
+"w": 180
 },
 "wacky-races": {
 "file": "https://en.wikipedia.org/wiki/File:Wacky_Races_Logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wacky_Races_%281968_TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/Wacky_Races_Logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/9f/Wacky_Races_Logo.jpg",
+"w": 180
 },
 "walking-with-beasts": {
 "file": "https://en.wikipedia.org/wiki/File:Walking_with_Beasts_DVD_cover.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Walking_with_Beasts",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/53/Walking_with_Beasts_DVD_cover.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/53/Walking_with_Beasts_DVD_cover.png",
+"w": 180
 },
 "walking-with-dinosaurs": {
 "file": "https://en.wikipedia.org/wiki/File:Walkingwithdinosdvdcover.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Walking_with_Dinosaurs",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/8c/Walkingwithdinosdvdcover.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/8c/Walkingwithdinosdvdcover.jpg",
+"w": 180
 },
 "wander-over-yonder": {
 "file": "https://en.wikipedia.org/wiki/File:Wander_Over_Yonder_wordmark.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wander_Over_Yonder",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wander_Over_Yonder_wordmark.svg/330px-Wander_Over_Yonder_wordmark.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wander_Over_Yonder_wordmark.svg/330px-Wander_Over_Yonder_wordmark.svg.png",
+"w": 180
 },
 "what-a-cartoon": {
 "file": "https://en.wikipedia.org/wiki/File:WhatACartoon%21.PNG",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/What_a_Cartoon%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/WhatACartoon%21.PNG/330px-WhatACartoon%21.PNG"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/WhatACartoon%21.PNG/330px-WhatACartoon%21.PNG",
+"w": 180
 },
 "what-s-new-scooby-doo": {
 "file": "https://en.wikipedia.org/wiki/File:Whats_new.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/What%27s_New%2C_Scooby-Doo%3F",
-"src": "https://upload.wikimedia.org/wikipedia/en/8/88/Whats_new.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/8/88/Whats_new.png",
+"w": 180
 },
 "whatever-happened-to-robot-jones": {
 "file": "https://en.wikipedia.org/wiki/File:Logo-robotjones.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Whatever_Happened_to..._Robot_Jones%3F",
-"src": "https://upload.wikimedia.org/wikipedia/en/c/c6/Logo-robotjones.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/c/c6/Logo-robotjones.gif",
+"w": 180
 },
 "wicked-science": {
 "file": "https://en.wikipedia.org/wiki/File:WickedScience.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wicked_Science",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/00/WickedScience.png/330px-WickedScience.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/0/00/WickedScience.png/330px-WickedScience.png",
+"w": 180
 },
 "winx-club": {
 "file": "https://en.wikipedia.org/wiki/File:Winx_Club_Nickelodeon_Logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Winx_Club",
-"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Winx_Club_Nickelodeon_Logo.svg/330px-Winx_Club_Nickelodeon_Logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Winx_Club_Nickelodeon_Logo.svg/330px-Winx_Club_Nickelodeon_Logo.svg.png",
+"w": 180
 },
 "wolverine-and-the-x-men": {
 "file": "https://en.wikipedia.org/wiki/File:Wolverineandthexmenanimated.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wolverine_and_the_X-Men_%28TV_series%29",
-"src": "https://upload.wikimedia.org/wikipedia/en/7/72/Wolverineandthexmenanimated.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/7/72/Wolverineandthexmenanimated.jpg",
+"w": 180
 },
 "wonder-woman": {
 "file": "https://en.wikipedia.org/wiki/File:Wonder_Woman_750.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wonder_Woman",
-"src": "https://upload.wikimedia.org/wikipedia/en/6/6b/Wonder_Woman_750.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/6/6b/Wonder_Woman_750.jpg",
+"w": 180
 },
 "woody-woodpecker-show": {
 "file": "https://en.wikipedia.org/wiki/File:Woody_Woodpecker_Show.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/The_Woody_Woodpecker_Show",
-"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Woody_Woodpecker_Show.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/9/95/Woody_Woodpecker_Show.png",
+"w": 180
 },
 "wordworld": {
 "file": "https://en.wikipedia.org/wiki/File:Wordworldlogo11211.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/WordWorld",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/77/Wordworldlogo11211.jpg/330px-Wordworldlogo11211.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/7/77/Wordworldlogo11211.jpg/330px-Wordworldlogo11211.jpg",
+"w": 180
 },
 "world-of-quest": {
 "file": "https://en.wikipedia.org/wiki/File:Worldofquest_logo.gif",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/World_of_Quest",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/dd/Worldofquest_logo.gif"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/dd/Worldofquest_logo.gif",
+"w": 180
 },
 "wow-wow-wubbzy": {
 "file": "https://en.wikipedia.org/wiki/File:Wow%21_Wow%21_Wubbzy%21_logo.svg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Wow%21_Wow%21_Wubbzy%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/Wow%21_Wow%21_Wubbzy%21_logo.svg/330px-Wow%21_Wow%21_Wubbzy%21_logo.svg.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/Wow%21_Wow%21_Wubbzy%21_logo.svg/330px-Wow%21_Wow%21_Wubbzy%21_logo.svg.png",
+"w": 180
 },
 "x-men": {
 "file": "https://en.wikipedia.org/wiki/File:X-Men_%28Vol._6%29_No._2_Mahmud_Asrar_Variant_%28Textless%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/X-Men",
-"src": "https://upload.wikimedia.org/wikipedia/en/d/db/X-Men_%28Vol._6%29_No._2_Mahmud_Asrar_Variant_%28Textless%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/d/db/X-Men_%28Vol._6%29_No._2_Mahmud_Asrar_Variant_%28Textless%29.jpg",
+"w": 180
 },
 "x-men-evolution": {
 "file": "https://en.wikipedia.org/wiki/File:X-Men_Evolution.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/X-Men%3A_Evolution",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/X-Men_Evolution.jpg/330px-X-Men_Evolution.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bb/X-Men_Evolution.jpg/330px-X-Men_Evolution.jpg",
+"w": 180
 },
 "xiaolin-chronicles": {
 "file": "https://en.wikipedia.org/wiki/File:Xiaolin_Chronicles.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Xiaolin_Chronicles",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Xiaolin_Chronicles.jpg/330px-Xiaolin_Chronicles.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Xiaolin_Chronicles.jpg/330px-Xiaolin_Chronicles.jpg",
+"w": 180
 },
 "xiaolin-showdown": {
 "file": "https://en.wikipedia.org/wiki/File:Xiaolin_Showdown_Logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Xiaolin_Showdown",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b5/Xiaolin_Showdown_Logo.png/330px-Xiaolin_Showdown_Logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b5/Xiaolin_Showdown_Logo.png/330px-Xiaolin_Showdown_Logo.png",
+"w": 180
 },
 "yin-yang-yo": {
 "file": "https://en.wikipedia.org/wiki/File:Yin-Yang-Yo-logo.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Yin_Yang_Yo%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Yin-Yang-Yo-logo.png/330px-Yin-Yang-Yo-logo.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Yin-Yang-Yo-logo.png/330px-Yin-Yang-Yo-logo.png",
+"w": 180
 },
 "yogi-s-treasure-hunt": {
 "file": "https://en.wikipedia.org/wiki/File:Yogi%27s_Treasure_Hunt_logo.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Yogi%27s_Treasure_Hunt",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/32/Yogi%27s_Treasure_Hunt_logo.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/32/Yogi%27s_Treasure_Hunt_logo.jpg",
+"w": 180
 },
 "young-justice": {
 "file": "https://en.wikipedia.org/wiki/File:Young_Justice_%28circa_2019%29.jpg",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Young_Justice",
-"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Young_Justice_%28circa_2019%29.jpg"
+"src": "https://upload.wikimedia.org/wikipedia/en/3/3e/Young_Justice_%28circa_2019%29.jpg",
+"w": 180
 },
 "zatch-bell": {
 "file": "https://en.wikipedia.org/wiki/File:Gash_Bel.png",
+"h": 240,
+"local": true,
 "page": "https://en.wikipedia.org/wiki/Zatch_Bell%21",
-"src": "https://upload.wikimedia.org/wikipedia/en/5/50/Gash_Bel.png"
+"src": "https://upload.wikimedia.org/wikipedia/en/5/50/Gash_Bel.png",
+"w": 180
 }
 }
