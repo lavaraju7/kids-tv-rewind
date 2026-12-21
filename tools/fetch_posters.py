@@ -13,7 +13,7 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.
 API = 'https://en.wikipedia.org/w/api.php'
 UA = 'kids-tv-rewind-static-site/1.0 (poster thumbnails for a personal fan page)'
 OUT = os.path.join(SITE, 'assets', 'posters')
-WIDTH = 160
+WIDTH, HEIGHT = 180, 240  # every saved picture is this size (3:4, fits the page's tiles)
 IMG_PACE = 8  # seconds between picture downloads; Wikimedia blocks bursts for ten minutes
 # Matches checked by hand and found to show the wrong thing
 EXCLUDE = {'batman', 'incredible-hulk', 'krypto-the-superdog'}
@@ -109,6 +109,20 @@ def search(s):
                 return (p['title'], th, desc)
     return None
 
+def reshape(im):
+    """Fit any picture into one WIDTH x HEIGHT (3:4) frame. Near-portrait
+    pictures are centre-cropped; wide logos and title cards are shown whole
+    over a blurred, darkened copy of themselves."""
+    from PIL import ImageFilter, ImageEnhance, ImageOps
+    r = im.width / im.height
+    if 0.6 <= r <= 0.95:
+        return ImageOps.fit(im, (WIDTH, HEIGHT), Image.LANCZOS, centering=(0.5, 0.4))
+    bg = ImageOps.fit(im, (WIDTH, HEIGHT), Image.LANCZOS).filter(ImageFilter.GaussianBlur(14))
+    bg = ImageEnhance.Brightness(bg).enhance(0.6)
+    fg = ImageOps.contain(im, (WIDTH - 8, HEIGHT - 8), Image.LANCZOS)
+    bg.paste(fg, ((WIDTH - fg.width) // 2, (HEIGHT - fg.height) // 2))
+    return bg
+
 def save(sid, thumb):
     # thumbnails are served from upload.wikimedia.org under the same path
     for i in range(6):
@@ -123,9 +137,8 @@ def save(sid, thumb):
     im = im.convert('RGBA') if im.mode in ('P', 'LA') else im
     if im.mode == 'RGBA':
         bg = Image.new('RGB', im.size, (255, 255, 255)); bg.paste(im, mask=im.split()[-1]); im = bg
-    im = im.convert('RGB')
-    if im.width > WIDTH: im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS)
-    im.save(os.path.join(OUT, sid + '.jpg'), 'JPEG', quality=78, optimize=True, progressive=True)
+    im = reshape(im.convert('RGB'))
+    im.save(os.path.join(OUT, sid + '.jpg'), 'JPEG', quality=80, optimize=True, progressive=True)
     return im.width, im.height
 
 def main():
@@ -134,6 +147,7 @@ def main():
     pj = os.path.join(SITE, 'posters.json')
     posters = json.load(open(pj)) if os.path.exists(pj) else {}
     todo = [s for s in shows if s['id'] not in posters and s['id'] not in EXCLUDE]
+    if os.environ.get('DOWNLOAD_ONLY'): todo = []
     found = {}
     first = lookup([s['title'] for s in todo])
     for s in todo:
